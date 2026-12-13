@@ -58,7 +58,7 @@
 <li><a href="https://www.12306.cn/index/" target="_blank" rel="noopener">铁路 12306</a> / <a href="https://www.csair.com/" target="_blank" rel="noopener">中国南方航空</a>｜铁路时刻为 12/13 查询，未订票；航班 12:15 按提供的行程，起飞时间及航站楼以票面与航司通知为准。</li>
 </ul></details>
 <p class="footer">2026 年 12 月 · 三亚 → 海口美兰 → 上海</p>
-<noscript><section class="panel day-card"><h2>行程速览</h2><p>12/18：君亭酒店（三亚大东海店）寄行李 → 椰子鸡 → 大东海海水浴场 → 16:00 左右出发，19:00 白鹭体育场周杰伦演唱会。</p><p>12/19：蜈支洲岛大陆游客码头 → 上岛 → 13:00 左右去排离岛船 → 后海冲浪或散步 → 糟粕醋火锅。停航改槟榔谷。</p><p>12/20：南山文化旅游区 → 第一农贸市场（新建街 155 号 / 07:30–17:30）买菠萝蜜寄上海 → 16:30 鹿回头入口。</p><p>12/21：三亚站 → 美兰站，建议 C7308 07:40–08:59 → 海口美兰机场，CZ6685 12:15 飞上海。启用 JavaScript 可用示意地图和高德按钮。</p></section></noscript>
+<noscript><section class="panel day-card"><h2>行程速览</h2><p>12/18：君亭酒店（三亚大东海店）寄行李 → 椰子鸡 → 大东海海水浴场 → 16:00 左右出发，19:00 白鹭体育场周杰伦演唱会。</p><p>12/19：蜈支洲岛大陆游客码头 → 上岛 → 13:00 左右去排离岛船 → 后海冲浪或散步 → 糟粕醋火锅。停航改槟榔谷。</p><p>12/20：南山文化旅游区 → 第一农贸市场（新建街 155 号 / 07:30–17:30）买菠萝蜜寄上海 → 市场旁吃炒冰 → 16:30 鹿回头入口。</p><p>12/21：三亚站 → 美兰站，建议 C7308 07:40–08:59 → 海口美兰机场，CZ6685 12:15 飞上海。启用 JavaScript 可用示意地图和高德按钮。</p></section></noscript>
 </main>
 <script>
 'use strict';
@@ -74,6 +74,7 @@ const pois={
  li:{name:'海南槟榔谷黎苗文化旅游区',short:'槟榔谷',meta:'保亭 · 停航备选',city:'保亭',query:'海南槟榔谷黎苗文化旅游区 游客中心',detail:'蜈支洲岛停航才换这条线。看黎锦、了解黎苗文化；不是冲浪后的追加项目。'},
  temple:{name:'南山文化旅游区 · 游客中心',short:'南山游客中心',meta:'崖州区 · 南山文化旅游区',loc:[109.209416,18.303353],detail:'上午先看海上观音，再去南山寺。导航先到游客中心，园内按步行或接驳指引走。'},
  market:{name:'第一农贸市场',short:'第一农贸市场',meta:'新建街 155 号 / 07:30–17:30',query:'第一农贸市场 新建街155号 三亚',detail:'去市场外围水果街挑菠萝蜜，现场寄上海。问清按整果还是净果肉称重、运费和到货时间，收好单号。'},
+ friedice:{name:'炒冰 · 阿菊冷饮店（第一市场店）',short:'阿菊炒冰',meta:'天涯区 · 红旗街一巷 19 号',loc:[109.508588,18.237104],detail:'12/20 买好菠萝蜜后顺路步行去，留 15–20 分钟，两人可以分一份。到店没开或排队太久，就在市场附近另找炒冰，不耽误 16:30 去鹿回头。'},
  sunset:{name:'鹿回头风景区入口',short:'鹿回头',meta:'吉阳区 · 鹿岭路 · 从入口上山',query:'鹿回头风景区 游客中心 三亚',loc:[109.506118,18.220825],detail:'16:30 左右到入口，给上山留时间。12/20 三亚日落约 18:10，天气好可等海湾亮灯再下山。'},
  rail:{name:'三亚站',short:'三亚站',meta:'吉阳区 · 育秀路｜始发站选“三亚”',loc:[109.492886,18.296447],detail:'推荐 C7308：07:40 三亚 → 08:59 美兰，距 12:15 起飞约 3 小时 16 分。备选 C7342：07:10 → 08:39。车次和余票以 12306 为准。'},
  meilan:{name:'美兰站',short:'美兰站',city:'海口',meta:'高铁到站选“美兰”，不要选“海口东”',loc:[110.461765,19.942473],detail:'下车跟航站楼指引步行换乘，按票面或航司信息确认航站楼，预留出站、步行和安检时间。'},
@@ -87,7 +88,7 @@ const days={
  rows:[['07:30–08:00','pier','从君亭打车去大陆侧码头，带泳衣、换洗衣物和防晒。'],['上午','island','乘船上岛，逛情人桥和沙滩；简餐后约 13:00 开始排离岛船。'],['下午','surf','两人入门课，开课时间听教练按海况安排。来不及就留在后海村散步。'],['晚餐','hotpot','回到大东海吃糟粕醋。']],
  note:'景区停航时换成 <button type="button" class="stop-name" data-jump="li">槟榔谷看黎锦</button>；只取消冲浪就保留上岛，下午改散步。'},
  '20':{date:'12/20',weekday:'周日',tab:'南山·日落',title:'南山寺＋菠萝蜜＋鹿回头',color:'#354f88',tag:'先走远路，下午回到市区。',init:'temple',
- rows:[['08:00 左右','temple','从大东海打车去南山；上午看海上观音、逛南山寺，午饭后回市区。'],['14:30–15:30','market','新建街 155 号 / 07:30–17:30。挑菠萝蜜，打包寄上海。'],['16:30 左右','sunset','到景区入口，留出上山时间；约 18:10 日落，天气好可等亮灯。']],
+ rows:[['08:00 左右','temple','从大东海打车去南山；上午看海上观音、逛南山寺，午饭后回市区。'],['14:30–15:30','market','新建街 155 号 / 07:30–17:30。挑菠萝蜜，打包寄上海。'],['买完水果','friedice','步行去市场附近吃一份炒冰，留 15–20 分钟，不挤占鹿回头的时间。'],['16:30 左右','sunset','到景区入口，留出上山时间；约 18:10 日落，天气好可等亮灯。']],
  note:'南山逛久了，就改酒店附近能代寄的水果店；不为买水果错过日落。'},
  '21':{date:'12/21',weekday:'周一',tab:'海口返程',title:'高铁到美兰，再飞上海',color:'#6b576e',tag:'去海口美兰机场，不去三亚凤凰机场。',init:'rail',
  rows:[['06:35 左右','hotel','搭推荐车次的话，这个时段退房后打车。坐备选早车则再提前约半小时。'],['07:40','rail','推荐 C7308：07:40 三亚 → 08:59 美兰。备选 C7342：07:10 → 08:39。'],['08:59','meilan','到美兰站后按指引步行去航站楼。'],['12:15','airport','CZ6685 海口飞上海。先走值机、托运和安检流程，有余量再逛机场。']],
@@ -97,11 +98,11 @@ const layouts={
  all:{pins:{hotel:[55,68,'right'],concert:[54,24,'right'],pier:[76,36,'up'],island:[89,50,'up'],temple:[16,39,'up'],market:[43,54,'up'],sunset:[42,76,'left']},lines:{18:['hotel','concert'],19:['hotel','pier','island'],20:['temple','market','sunset']}},
  18:{pins:{hotel:[45,56,'left'],coco:[54,69,'down'],beach:[67,72,'right'],concert:[59,24,'right']},lines:{18:['hotel','coco','beach','hotel','concert']}},
  19:{pins:{hotel:[25,71,'left'],pier:[63,37,'up'],island:[85,43,'up'],surf:[70,61,'right'],hotpot:[41,78,'right']},lines:{19:['hotel','pier','island','pier','surf','hotpot']}},
- 20:{pins:{hotel:[73,61,'right'],temple:[17,36,'up'],market:[49,52,'up'],sunset:[61,72,'left']},lines:{20:['hotel','temple','market','sunset']}},
+ 20:{pins:{hotel:[73,61,'right'],temple:[17,36,'up'],market:[49,52,'up'],friedice:[62,40,'up'],sunset:[61,72,'left']},lines:{20:['hotel','temple','market','friedice','sunset']}},
  21:{pins:{hotel:[15,69,'up'],rail:[35,57,'up'],meilan:[62,40,'up'],airport:[83,31,'up']},lines:{21:['hotel','rail','meilan','airport']}},
  walk:{pins:{hotel:[34,38,'up'],coco:[48,57,'up'],hotpot:[66,52,'right'],beach:[71,72,'up']},lines:{18:['hotel','coco','beach','hotel'],19:['hotel','hotpot']}}
 };
-const kinds={hotel:'stay',coco:'food',beach:'sight',concert:'sight',island:'sight',surf:'sight',hotpot:'food',li:'sight',temple:'sight',market:'sight',sunset:'sight'};
+const kinds={hotel:'stay',coco:'food',beach:'sight',concert:'sight',island:'sight',surf:'sight',hotpot:'food',li:'sight',temple:'sight',market:'sight',friedice:'food',sunset:'sight'};
 const $=s=>document.querySelector(s);
 const cityCode={'三亚':'460200','海口':'460100','保亭':'469029'};
 const esc=s=>String(s).replace(/[&<>'"]/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[k]));
@@ -110,7 +111,7 @@ const amap=(path,args)=>'https://uri.amap.com/'+path+'?'+new URLSearchParams({sr
 const keyword=(p,app)=>amap('search',{keyword:p.query||p.name,city:poiCity(p),callnative:app?'1':'0'});
 const place=(p,app)=>p.loc?amap('marker',{position:p.loc.join(','),name:p.name,coordinate:'gaode',callnative:app?'1':'0'}):keyword(p,app);
 const travel=(p,app,walk=false)=>p.loc?amap('navigation',{to:[...p.loc,p.name].join(','),mode:walk?'walk':'car',policy:walk?'0':'1',coordinate:'gaode',callnative:app?'1':'0'}):keyword(p,app);
-const walkStops=new Set(['coco','beach','hotpot','airport']);
+const walkStops=new Set(['coco','beach','hotpot','friedice','airport']);
 const ids=Object.keys(days).sort();
 const tabLabel={all:'全部日期',18:'看海 · 演唱会',19:'上岛 · 冲浪',20:'南山 · 日落',21:'海口返程'};
 const visible={sight:true,food:true,stay:true};
