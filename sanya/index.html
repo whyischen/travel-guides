@@ -127,7 +127,8 @@ const amap=(path,args)=>'https://uri.amap.com/'+path+'?'+new URLSearchParams({sr
 const keyword=(p,app)=>amap('search',{keyword:p.query||p.name,city:poiCity(p),callnative:app?'1':'0'});
 const place=(p,app)=>p.loc?amap('marker',{position:p.loc.join(','),name:p.name,coordinate:'gaode',callnative:app?'1':'0'}):keyword(p,app);
 const travel=(p,app,walk=false)=>p.loc?amap('navigation',{to:[...p.loc,p.name].join(','),mode:walk?'walk':'car',policy:walk?'0':'1',coordinate:'gaode',callnative:app?'1':'0'}):keyword(p,app);
-const dpUrl=p=>'https://www.dianping.com/search/keyword/345/0_'+encodeURIComponent(p.dp);
+const dpHost=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)?'https://m.dianping.com':'https://www.dianping.com';
+const dpUrl=p=>dpHost+'/search/keyword/345/0_'+encodeURIComponent(p.dp);
 const dpLink=p=>p.dp?`<a class="dp-link" href="${esc(dpUrl(p))}" target="_blank" rel="noopener" aria-label="${esc(p.name+'：在大众点评搜索')}">点评</a>`:'';
 const walkStops=new Set(['beach','hotpot','airport']);
 const ids=Object.keys(days).sort();
