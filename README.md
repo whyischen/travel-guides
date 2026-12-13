@@ -1,1 +1,3 @@
-# travel-guides
+# 旅行攻略
+
+- [三亚三日路线图](./sanya/)

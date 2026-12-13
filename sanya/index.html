@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>三亚三日路线图 · 12 月 18–21 日</title>
+<style>
+:root{color-scheme:light;--page:#fff;--panel:#f4f5f4;--ink:#202925;--muted:#56635e;--line:#dfe5df;--land:#f4f5eb;--sea:#dcecef;--teal:#136b59;--chip:#eef1ee;--shadow:0 1px 5px #203b3029;--sans:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.6 var(--sans);-webkit-text-size-adjust:100%}[hidden]{display:none!important}h1,h2,h3,p{margin:0}a{color:inherit}button{font:inherit;color:inherit}button:focus-visible,a:focus-visible,#map:focus-visible{outline:2px solid var(--teal);outline-offset:3px}a,button{-webkit-tap-highlight-color:#0b715c19}.wrap{width:min(980px,100%);margin:auto;padding:24px max(18px,env(safe-area-inset-right)) 36px max(18px,env(safe-area-inset-left))}.header{margin-bottom:16px}.overline{font-size:12px;font-weight:650;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.03em}.header h1{font-size:clamp(28px,5vw,36px);line-height:1.17;letter-spacing:-.025em;margin:3px 0 5px}.lede{color:var(--muted);font-size:14px;text-wrap:pretty}.visually-hidden{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;margin:-1px}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 13px}.tab{--c:var(--teal);display:block;position:relative;background:var(--chip);border:1px solid transparent;border-radius:12px;padding:8px 8px 7px 23px;text-align:left;cursor:pointer;line-height:1.35;min-height:52px}.tab::before{content:"";position:absolute;top:14px;left:10px;width:7px;height:7px;background:var(--c);border-radius:50%}.tab:hover{background:#f8faf9}.tab[aria-pressed=true]{background:#fff;border-color:var(--ink);box-shadow:inset 0 0 0 .5px var(--ink)}.tab-date{display:block;font-size:13px;font-weight:750;font-variant-numeric:tabular-nums}.tab-name{display:block;color:var(--muted);font-size:12px;margin-top:2px;white-space:nowrap}
+.map-toolbar{display:flex;align-items:center;gap:7px 14px;justify-content:space-between;flex-wrap:wrap;margin:0 0 9px}.seg,.layers{display:flex;align-items:center;gap:4px}.seg{background:var(--chip);padding:3px;border-radius:999px}.seg button,.layers button{border:0;border-radius:999px;cursor:pointer;font-size:13px;white-space:nowrap;min-height:40px}.seg button{background:none;padding:0 13px;font-weight:650;color:var(--muted)}.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:var(--shadow)}.layers button{background:var(--chip);padding:0 9px;display:inline-flex;align-items:center;gap:4px}.layers button[aria-pressed=false]{background:white;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted);text-decoration:line-through}.layers button:disabled{opacity:.45;cursor:default}.layer-dot{width:7px;height:7px;background:#8b5d39;border-radius:50%}.layer-dot.sight{background:var(--teal)}.layer-dot.stay{border-radius:2px;background:#4c5e73}
+.map-shell{min-width:0}.map-frame{position:relative;isolation:isolate;overflow:hidden;height:clamp(360px,58vh,550px);border-radius:17px;border:1px solid #d2e0d9;background:var(--sea)}.map{position:absolute;inset:0;overflow:hidden;touch-action:none;user-select:none;cursor:grab}.map.dragging{cursor:grabbing}.map:focus-visible{outline-offset:-3px}.map-world,.base{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0}.base{pointer-events:none}.geo-label{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));color:#56776b;font-size:12px;letter-spacing:.095em;font-weight:750;pointer-events:none;white-space:nowrap}.map-caption{position:absolute;left:10px;top:9px;background:#fffffff2;color:var(--muted);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:650;z-index:3;pointer-events:none;max-width:calc(100% - 72px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.zoom{position:absolute;right:9px;top:9px;display:flex;flex-direction:column;gap:6px;z-index:3}.zoom button{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid #d4e1da;background:#fff;box-shadow:var(--shadow);border-radius:50%;cursor:pointer;font-size:20px;line-height:1}.zoom button:last-child{font-size:11px;font-weight:700}.zoom button:disabled{opacity:.55;cursor:default}.map-foot{display:flex;gap:5px 12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:7px 2px 8px;color:var(--muted);font-size:11px}.key{display:flex;flex-wrap:wrap;gap:5px 11px}.key b{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.key i{width:12px;height:3px;border-radius:2px;background:var(--c)}
+.pin{--c:var(--teal);position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));width:44px;height:44px;border:0;background:transparent;display:grid;place-items:center;padding:0;cursor:pointer;border-radius:50%;z-index:1}.pin[aria-pressed=true],.pin:focus-visible{z-index:2}.pin.context:not([aria-pressed=true]){opacity:.65}.pin .dot{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px #143b355a;background:var(--c);color:#fff;font-size:11px;font-weight:800;line-height:1;pointer-events:none}.pin:hover .dot,.pin[aria-pressed=true] .dot{box-shadow:0 0 0 2px var(--c),0 2px 7px #143b3560}.pin-label{position:absolute;top:100%;left:50%;transform:translate(-50%,-9px);white-space:nowrap;font-weight:750;font-size:11px;color:#263a32;background:#fffffff0;padding:0 5px;border:1px solid #d8e4dc;border-radius:5px;pointer-events:none}.pin[data-side=up] .pin-label{top:auto;bottom:100%;transform:translate(-50%,9px)}.pin[data-side=right] .pin-label{left:calc(100% - 3px);top:50%;transform:translate(0,-50%)}.pin[data-side=left] .pin-label{left:3px;top:50%;transform:translate(-100%,-50%)}
+.detail{border-radius:15px;background:var(--panel);padding:13px 16px 14px;min-width:0;scroll-margin-block:10px}.detail-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.035em;color:var(--teal)}.tag{border-radius:999px;font-size:11px;font-weight:700;padding:1px 8px;background:#e4ede7;color:#255c4c;white-space:nowrap}.detail h3{font-size:18px;line-height:1.35;margin:4px 0 3px}.detail .meta{color:var(--muted);font-size:13px}.detail .description{font-size:14px;margin-top:4px}.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:43px;padding:5px 10px;border:1px solid #d1dfd6;border-radius:999px;text-decoration:none;font-size:12px;font-weight:720;background:#fff;color:#185243}.btn.primary{background:#186350;color:white;border-color:#186350}.btn:hover{background:#e8f2ec}.btn.primary:hover{background:#114b3d}.hint{color:var(--muted);font-size:11px;margin-top:6px}
+.schedule-head{display:flex;justify-content:space-between;align-items:baseline;gap:3px 10px;flex-wrap:wrap;margin:19px 0 7px}.schedule-head h2{font-size:20px}.schedule-head p{color:var(--muted);font-size:12px}.schedule{display:grid;gap:10px}.day-card{--c:var(--teal);border:1px solid var(--line);border-radius:15px;padding:13px 15px;min-width:0}.day-head{border-bottom:1px solid var(--line);padding-bottom:7px;margin-bottom:3px}.day-head .eyebrow{color:var(--c)}.day-head h3{font-size:17px;line-height:1.4}.day-head p{color:var(--muted);font-size:12px;margin-top:2px}.rows{list-style:none;margin:0;padding:0}.rows li{display:grid;grid-template-columns:4.7em minmax(0,1fr) 41px;gap:7px;align-items:start;padding:6px 0}.rows li+li{border-top:1px solid #edf0ed}.time{font-size:12px;font-weight:730;font-variant-numeric:tabular-nums;color:var(--c);padding-top:3px;overflow-wrap:anywhere}.stop-name{background:none;border:0;cursor:pointer;text-align:left;padding:0;font-weight:750;line-height:1.45;text-decoration:underline;text-decoration-color:#9fbbb0;text-underline-offset:3px}.stop-name:hover,.stop-name[aria-current=location]{color:var(--teal)}.row-copy{color:var(--muted);font-size:13px;margin-top:3px}.row-go{width:41px;height:41px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-decoration:none;color:var(--teal);font-size:17px}.row-go:hover{background:var(--chip)}.day-note{background:var(--panel);margin-top:6px;padding:7px 9px;border-radius:8px;font-size:12px}.day-note a,.notes a{font-weight:700;color:var(--teal);text-underline-offset:3px}
+.notes{display:grid;gap:8px;margin-top:20px}.notes>h2{font-size:19px}.notes section{padding:10px 14px;border-radius:12px;background:var(--panel)}.notes h3{font-size:15px}.notes p{color:var(--muted);font-size:13px;margin-top:3px}.sources,.footer{font-size:12px;margin-top:14px;color:var(--muted)}.sources summary{cursor:pointer;font-weight:700}.sources ul{padding-left:20px}.sources a{text-underline-offset:2px}
+@media(max-width:640px){.wrap{padding-top:14px}.tabs{gap:5px;margin-bottom:10px}.tab{padding:7px 2px;text-align:center;min-height:46px;border-radius:9px}.tab::before{display:none}.tab-date{font-size:12px}.tab-name{font-size:11px}.map-frame{height:clamp(335px,45svh,440px);border-radius:14px}.layers button{min-height:34px;padding:0 7px;font-size:12px}.seg button{min-height:34px;padding:0 10px;font-size:12px}.map-foot{line-height:1.4}.geo-label{font-size:10px}.pin-label{font-size:10px}.pin .dot{width:24px;height:24px}}
+@media(max-width:369px){.wrap{padding-inline:11px}.tab-name{font-size:10px}.map-toolbar{column-gap:4px}.layers{gap:3px}.layers button{padding-inline:6px}.tab{padding-inline:1px}.day-card{padding-inline:11px}.rows li{grid-template-columns:4.2em minmax(0,1fr) 36px}.row-go{width:36px;height:40px}.pin-label{max-width:78px;overflow:hidden;text-overflow:ellipsis}}
+@media print{.wrap{width:100%;padding:0}.tabs,.map-toolbar,.zoom,.quick,.row-go,.hint{display:none}.map-frame{height:260px;break-inside:avoid}.detail,.day-card{break-inside:avoid}#schedule .day-card[hidden]{display:block!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="header">
+<p class="overline">2026.12.18–21 · 2 人同行 · 大东海住宿</p>
+<h1>三亚三日路线图</h1>
+<p class="lede">大东海看海、白鹭体育场听歌、上岛冲浪、南山和鹿回头。21 日从海口美兰返程。</p>
+</header>
+<nav id="tabs" class="tabs" aria-label="按日期查看攻略"></nav>
+<div class="map-toolbar" aria-label="地图设置">
+ <div class="seg" role="group" aria-label="地图范围"><button type="button" data-mode="all" aria-pressed="true">全程地图</button><button type="button" data-mode="walk" aria-pressed="false">大东海步行</button></div>
+ <div class="layers" role="group" aria-label="显示地点类别"><button type="button" data-layer="sight" aria-pressed="true"><i class="layer-dot sight" aria-hidden="true"></i>景点</button><button type="button" data-layer="food" aria-pressed="true"><i class="layer-dot" aria-hidden="true"></i>餐饮</button><button type="button" data-layer="stay" aria-pressed="true"><i class="layer-dot stay" aria-hidden="true"></i>住宿</button></div>
+</div>
+<section class="explorer" id="explorer" aria-label="路线地图和选中地点">
+ <div class="map-shell">
+  <div class="map-frame">
+   <div class="map" id="map" tabindex="0" role="region" aria-label="交互路线示意图" aria-describedby="map-help"></div>
+   <h2 id="map-title" class="map-caption">三亚路线总览</h2>
+   <div class="zoom" role="group" aria-label="地图缩放"><button type="button" data-zoom="in" aria-label="放大地图">+</button><button type="button" data-zoom="out" aria-label="缩小地图">−</button><button type="button" data-zoom="reset" aria-label="重置地图视野">复位</button></div>
+  </div>
+  <div class="map-foot"><div class="key" id="key"></div><span id="map-help">示意图不按比例 · 点站点，双指或用按钮缩放</span></div>
+ </div>
+ <section id="detail" class="detail" aria-labelledby="detail-title" aria-live="polite" tabindex="-1"></section>
+</section>
+<div class="schedule-head"><h2>每日安排</h2><p id="schedule-sub">景点时段供参考，演唱会和航班单列。</p></div>
+<section id="schedule" class="schedule" aria-label="按日期排列的行程"></section>
+<div class="notes" aria-labelledby="notes-title">
+<h2 id="notes-title">住宿与交通</h2>
+<section><h3><button type="button" class="stop-name" data-jump="hotel">君亭酒店（三亚大东海店）</button> · 三晚不换酒店</h3><p>吉阳区海花路 13 号。周边步行，远程两个人共打一辆车，不租电摩。</p></section>
+<section><h3>演唱会大巴：先别买</h3><p>去程可打车到当天指定落客点；回程优先看主办方和交警公告。商业大巴要核对散场后的发车时间、两人座位和下车点。没有合适班次就去指定上车区叫车。</p></section>
+<section><h3>菠萝蜜现场寄，返程不带着走</h3><p>20 日在第一农贸市场买水果寄上海。21 日高铁到美兰站，按票面航站楼办值机、托运和安检，有时间再逛机场。</p></section>
+</div>
+<details class="sources"><summary>行前复核与资料入口</summary><ul>
+<li><a href="https://detail.damai.cn/item.htm?id=1065510412698" target="_blank" rel="noopener">大麦 · 周杰伦三亚场</a>｜场次、入场与临时通知以票务和主办方为准。</li>
+<li><a href="https://www.visitsanya.com/zh/destination/%E5%A4%A7%E4%B8%9C%E6%B5%B7" target="_blank" rel="noopener">三亚旅发局 · 大东海</a> / <a href="https://www.visitsanya.com/zh/destination/%E5%8D%97%E5%B1%B1%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8%E5%8C%BA" target="_blank" rel="noopener">南山文化旅游区</a> / <a href="https://coach.wuzhizhou.com/ticket/" target="_blank" rel="noopener">蜈支洲岛票务</a>｜当天泳区、停航和预约以现场通知为准。</li>
+<li><a href="https://www.visitsanya.com/zh/22688.html" target="_blank" rel="noopener">三亚旅发局 · 水果市场与打包寄送</a></li>
+<li><a href="https://www.12306.cn/index/" target="_blank" rel="noopener">铁路 12306</a> / <a href="https://www.csair.com/" target="_blank" rel="noopener">中国南方航空</a>｜铁路时刻为 12/13 查询，未订票；航班 12:15 按提供的行程，起飞时间及航站楼以票面与航司通知为准。</li>
+</ul></details>
+<p class="footer">2026 年 12 月 · 三亚 → 海口美兰 → 上海</p>
+<noscript><section class="panel day-card"><h2>行程速览</h2><p>12/18：君亭酒店（三亚大东海店）寄行李 → 椰子鸡 → 大东海海水浴场 → 16:00 左右出发，19:00 白鹭体育场周杰伦演唱会。</p><p>12/19：蜈支洲岛大陆游客码头 → 上岛 → 13:00 左右去排离岛船 → 后海冲浪或散步 → 糟粕醋火锅。停航改槟榔谷。</p><p>12/20：南山文化旅游区 → 第一农贸市场（新建街 155 号 / 07:30–17:30）买菠萝蜜寄上海 → 16:30 鹿回头入口。</p><p>12/21：三亚站 → 美兰站，建议 C7308 07:40–08:59 → 海口美兰机场，CZ6685 12:15 飞上海。启用 JavaScript 可用示意地图和高德按钮。</p></section></noscript>
+</main>
+<script>
+'use strict';
+const pois={
+ hotel:{name:'君亭酒店（三亚大东海店）',short:'君亭酒店',meta:'吉阳区 · 海花路 13 号',query:'三亚大东海君亭酒店 海花路13号',loc:[109.520844,18.223387],detail:'三晚住同一家。18 日先寄行李；大东海一带步行，远程两人合打一辆车。'},
+ coco:{name:'椰小鸡·椰子鸡（大东海银泰店）',short:'椰子鸡',meta:'大东海 · 银泰店',loc:[109.519885,18.221692],detail:'18 日午餐，放好行李再去，两人吃完步行去海边。'},
+ beach:{name:'大东海海水浴场',short:'大东海海水浴场',meta:'吉阳区 · 大东海旅游区',query:'大东海旅游区 海滨浴场',loc:[109.518094,18.220061],detail:'从酒店附近步行，留约一小时散步、拍照。想下水就看当天泳区和旗帜，随后回酒店换衣休息。'},
+ concert:{name:'三亚市体育中心白鹭体育场',short:'白鹭体育场',meta:'吉阳区 · 抱坡路 88 号｜12/18 19:00',loc:[109.517680,18.310246],detail:'周杰伦演唱会。建议 16:00 左右从酒店出发，带购票对应证件；临时交通管制时，以当天落客点和进场口为准。'},
+ pier:{name:'蜈支洲岛大陆侧游客码头',short:'蜈支洲游客码头',meta:'海棠区 · 藤海街 · 大陆侧景区入口',query:'蜈支洲岛旅游风景区(入口) 藤海街',loc:[109.724855,18.272872],detail:'打车到藤海街景区入口，再步行按指引去检票、乘船。不要导航到岛上的景点。'},
+ island:{name:'蜈支洲岛 · 情人桥和沙滩',short:'蜈支洲岛',meta:'游览方式：船＋步行',query:'蜈支洲岛 情人桥',detail:'上午上岛逛沙滩和情人桥，不再加潜水。中午简餐，13:00 左右去排离岛船。陆路导航只到大陆侧码头。',dest:'pier'},
+ surf:{name:'后海皇后湾 · 冲浪',short:'后海冲浪',meta:'海棠区 · 后海村 · 集合点以教练通知为准',query:'后海村 皇后湾 冲浪',detail:'下午报两人入门课，优先选可因海况取消或改期的。返船迟或不适合下水，就在后海村散步。'},
+ hotpot:{name:'琼州·糟粕醋火锅（大东海银泰店）',short:'糟粕醋',meta:'大东海 · 银泰店',query:'琼州糟粕醋(大东海银泰店)',loc:[109.520581,18.221450],detail:'19 日晚回大东海吃；回得晚先确认餐厅接待时间。'},
+ li:{name:'海南槟榔谷黎苗文化旅游区',short:'槟榔谷',meta:'保亭 · 停航备选',city:'保亭',query:'海南槟榔谷黎苗文化旅游区 游客中心',detail:'蜈支洲岛停航才换这条线。看黎锦、了解黎苗文化；不是冲浪后的追加项目。'},
+ temple:{name:'南山文化旅游区 · 游客中心',short:'南山游客中心',meta:'崖州区 · 南山文化旅游区',loc:[109.209416,18.303353],detail:'上午先看海上观音，再去南山寺。导航先到游客中心，园内按步行或接驳指引走。'},
+ market:{name:'第一农贸市场',short:'第一农贸市场',meta:'新建街 155 号 / 07:30–17:30',query:'第一农贸市场 新建街155号 三亚',detail:'去市场外围水果街挑菠萝蜜，现场寄上海。问清按整果还是净果肉称重、运费和到货时间，收好单号。'},
+ sunset:{name:'鹿回头风景区入口',short:'鹿回头',meta:'吉阳区 · 鹿岭路 · 从入口上山',query:'鹿回头风景区 游客中心 三亚',loc:[109.506118,18.220825],detail:'16:30 左右到入口，给上山留时间。12/20 三亚日落约 18:10，天气好可等海湾亮灯再下山。'},
+ rail:{name:'三亚站',short:'三亚站',meta:'吉阳区 · 育秀路｜始发站选“三亚”',loc:[109.492886,18.296447],detail:'推荐 C7308：07:40 三亚 → 08:59 美兰，距 12:15 起飞约 3 小时 16 分。备选 C7342：07:10 → 08:39。车次和余票以 12306 为准。'},
+ meilan:{name:'美兰站',short:'美兰站',city:'海口',meta:'高铁到站选“美兰”，不要选“海口东”',loc:[110.461765,19.942473],detail:'下车跟航站楼指引步行换乘，按票面或航司信息确认航站楼，预留出站、步行和安检时间。'},
+ airport:{name:'海口美兰国际机场',short:'美兰机场',city:'海口',meta:'12/21 12:15 · CZ6685 · 海口 → 上海',query:'海口美兰国际机场 航站楼',detail:'从美兰站步行换乘；先确认航站楼、办值机托运和过安检，还有空再逛机场。航班变化以票面和航司为准。'}
+};
+const days={
+ '18':{date:'12/18',weekday:'周五',tab:'看海·演唱会',title:'大东海＋周杰伦',color:'#a84c2c',tag:'先在海边放松，进场时间不压缩。',init:'concert',
+ rows:[['上午','hotel','抵达后先寄行李，客房未好也不必等。'],['12:30','coco','两人午餐；如果到得晚，先吃饭，缩短海边停留。'],['午后','beach','步行去浴场，玩约 1 小时，再回酒店换衣休息。'],['16:00 左右','concert','去程打车或坐当天合适的接驳；19:00 开唱。散场后按指引去上车点。']],
+ note:'如果抵达延误，先减海边时间，不为了多玩压缩进场。'},
+ '19':{date:'12/19',weekday:'周六',tab:'上岛·冲浪',title:'蜈支洲岛＋后海冲浪',color:'#0b715c',tag:'最满的一天，不再叠加潜水。',init:'pier',
+ rows:[['07:30–08:00','pier','从君亭打车去大陆侧码头，带泳衣、换洗衣物和防晒。'],['上午','island','乘船上岛，逛情人桥和沙滩；简餐后约 13:00 开始排离岛船。'],['下午','surf','两人入门课，开课时间听教练按海况安排。来不及就留在后海村散步。'],['晚餐','hotpot','回到大东海吃糟粕醋。']],
+ note:'景区停航时换成 <button type="button" class="stop-name" data-jump="li">槟榔谷看黎锦</button>；只取消冲浪就保留上岛，下午改散步。'},
+ '20':{date:'12/20',weekday:'周日',tab:'南山·日落',title:'南山寺＋菠萝蜜＋鹿回头',color:'#354f88',tag:'先走远路，下午回到市区。',init:'temple',
+ rows:[['08:00 左右','temple','从大东海打车去南山；上午看海上观音、逛南山寺，午饭后回市区。'],['14:30–15:30','market','新建街 155 号 / 07:30–17:30。挑菠萝蜜，打包寄上海。'],['16:30 左右','sunset','到景区入口，留出上山时间；约 18:10 日落，天气好可等亮灯。']],
+ note:'南山逛久了，就改酒店附近能代寄的水果店；不为买水果错过日落。'},
+ '21':{date:'12/21',weekday:'周一',tab:'海口返程',title:'高铁到美兰，再飞上海',color:'#6b576e',tag:'去海口美兰机场，不去三亚凤凰机场。',init:'rail',
+ rows:[['06:35 左右','hotel','搭推荐车次的话，这个时段退房后打车。坐备选早车则再提前约半小时。'],['07:40','rail','推荐 C7308：07:40 三亚 → 08:59 美兰。备选 C7342：07:10 → 08:39。'],['08:59','meilan','到美兰站后按指引步行去航站楼。'],['12:15','airport','CZ6685 海口飞上海。先走值机、托运和安检流程，有余量再逛机场。']],
+ note:'建议车次不是已订车票。<a href="https://www.12306.cn/index/" target="_blank" rel="noopener">去 12306 复核车次和余票 ↗</a>'}
+};
+const layouts={
+ all:{pins:{hotel:[55,68,'right'],concert:[54,24,'right'],pier:[76,36,'up'],island:[89,50,'up'],temple:[16,39,'up'],market:[43,54,'up'],sunset:[42,76,'left']},lines:{18:['hotel','concert'],19:['hotel','pier','island'],20:['temple','market','sunset']}},
+ 18:{pins:{hotel:[45,56,'left'],coco:[54,69,'down'],beach:[67,72,'right'],concert:[59,24,'right']},lines:{18:['hotel','coco','beach','hotel','concert']}},
+ 19:{pins:{hotel:[25,71,'left'],pier:[63,37,'up'],island:[85,43,'up'],surf:[70,61,'right'],hotpot:[41,78,'right']},lines:{19:['hotel','pier','island','pier','surf','hotpot']}},
+ 20:{pins:{hotel:[73,61,'right'],temple:[17,36,'up'],market:[49,52,'up'],sunset:[61,72,'left']},lines:{20:['hotel','temple','market','sunset']}},
+ 21:{pins:{hotel:[15,69,'up'],rail:[35,57,'up'],meilan:[62,40,'up'],airport:[83,31,'up']},lines:{21:['hotel','rail','meilan','airport']}},
+ walk:{pins:{hotel:[34,38,'up'],coco:[48,57,'up'],hotpot:[66,52,'right'],beach:[71,72,'up']},lines:{18:['hotel','coco','beach','hotel'],19:['hotel','hotpot']}}
+};
+const kinds={hotel:'stay',coco:'food',beach:'sight',concert:'sight',island:'sight',surf:'sight',hotpot:'food',li:'sight',temple:'sight',market:'sight',sunset:'sight'};
+const $=s=>document.querySelector(s);
+const cityCode={'三亚':'460200','海口':'460100','保亭':'469029'};
+const esc=s=>String(s).replace(/[&<>'"]/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[k]));
+const poiCity=p=>cityCode[p.city||'三亚'];
+const amap=(path,args)=>'https://uri.amap.com/'+path+'?'+new URLSearchParams({src:'SanyaTripGuide',...args});
+const keyword=(p,app)=>amap('search',{keyword:p.query||p.name,city:poiCity(p),callnative:app?'1':'0'});
+const place=(p,app)=>p.loc?amap('marker',{position:p.loc.join(','),name:p.name,coordinate:'gaode',callnative:app?'1':'0'}):keyword(p,app);
+const travel=(p,app,walk=false)=>p.loc?amap('navigation',{to:[...p.loc,p.name].join(','),mode:walk?'walk':'car',policy:walk?'0':'1',coordinate:'gaode',callnative:app?'1':'0'}):keyword(p,app);
+const walkStops=new Set(['coco','beach','hotpot','airport']);
+const ids=Object.keys(days).sort();
+const tabLabel={all:'全部日期',18:'看海 · 演唱会',19:'上岛 · 冲浪',20:'南山 · 日落',21:'海口返程'};
+const visible={sight:true,food:true,stay:true};
+let activeDay='all',mapMode='all',activePin=null;
+
+function renderTabs(){
+ $('#tabs').innerHTML=['all',...ids].map(id=>`<button class="tab" type="button" data-day="${id}" style="--c:${days[id]?.color||'var(--teal)'}" aria-pressed="false"><span class="tab-date">${days[id]?.date||'全程'}</span><span class="tab-name">${tabLabel[id]}</span></button>`).join('');
+}
+function renderSchedule(){
+ $('#schedule').innerHTML=ids.map(id=>{const d=days[id];return `<article id="day-${id}" class="day-card" style="--c:${d.color}"><header class="day-head"><p class="eyebrow">${d.date} · ${d.weekday}</p><h3>${d.title}</h3><p>${d.tag}</p></header><ol class="rows">${d.rows.map(([t,key,copy])=>{const p=pois[key],target=pois[p.dest||key];return `<li><span class="time">${t}</span><div><button type="button" class="stop-name" data-jump="${key}">${esc(p.name)}</button><p class="row-copy">${esc(copy)}</p></div><a class="row-go" aria-label="${esc(p.dest?'导航到大陆码头':p.name+'：打开高德') }" href="${esc(travel(target,true,walkStops.has(key)))}" target="_blank" rel="noopener">↗</a></li>`;}).join('')}</ol><div class="day-note">${d.note}</div></article>`;}).join('');
+}
+function init(){
+ renderTabs();renderSchedule();
+ $('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(b)showDay(b.dataset.day);});
+ $('.map-toolbar').addEventListener('click',e=>{
+   const b=e.target.closest('button');if(!b)return;
+   if(b.dataset.mode){
+     mapMode=b.dataset.mode;
+     if(mapMode==='walk'&&!['all','18','19'].includes(activeDay))activeDay='18';
+     updateView();
+   }else if(b.dataset.layer){
+     const key=b.dataset.layer;visible[key]=!visible[key];b.setAttribute('aria-pressed',String(visible[key]));applyFilters();
+   }
+ });
+ $('#map').addEventListener('click',e=>{
+   const b=e.target.closest('[data-pin]');if(!b||performance.now()<camera.suppressUntil)return;
+   showStop(b.dataset.pin);revealDetail(false);
+ });
+ document.querySelector('main').addEventListener('click',e=>{
+   const b=e.target.closest('[data-jump]');if(!b)return;
+   const key=b.dataset.jump,rowDay=b.closest('.day-card')?.id.slice(4);
+   const kind=kinds[key];
+   if(kind&&!visible[kind]){visible[kind]=true;$(`[data-layer="${kind}"]`).setAttribute('aria-pressed','true');}
+   if(!$('#map').querySelector(`[data-pin="${key}"]`)&&rowDay&&key!=='li'){
+     if(mapMode==='walk')mapMode='all';
+     if(activeDay==='all')activeDay=rowDay;
+     updateView();
+   }else applyFilters();
+   showStop(key);revealDetail(true);
+ });
+ bindCamera();showDay('all');
+}
+function revealDetail(focus){
+ const card=$('#detail');
+ card.scrollIntoView({block:'nearest'});
+ if(focus)card.focus({preventScroll:true});
+}
+function showDay(id){
+ activeDay=id;
+ if(mapMode==='walk'&&!['all','18','19'].includes(id))mapMode='all';
+ updateView();
+}
+function updateView(){
+ document.querySelectorAll('[data-day]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.day===activeDay)));
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mapMode)));
+ ids.forEach(d=>$('#day-'+d).hidden=activeDay!=='all'&&activeDay!==d);
+ $('#schedule-sub').textContent=activeDay==='all'?'景点时段供参考 · 车票与航班以最新通知为准':`${days[activeDay].date} · ${days[activeDay].weekday}`;
+ $('#map-title').textContent=mapMode==='walk'?'大东海步行 · 酒店周边':activeDay==='all'?'三亚路线总览':days[activeDay].title;
+ renderMap();showStop(null);
+}
+function renderMap(){
+ const id=mapMode==='walk'?'walk':activeDay, ret=id==='21',walk=id==='walk';
+ const {pins,lines}=layouts[id];
+ const xy=k=>[pins[k][0]*680/100,pins[k][1]*397/100];
+ const coastByView={
+   all:'M0 0H680V127C642 121 606 116 565 135C516 155 536 176 492 193C451 211 441 219 420 244C390 267 388 304 344 314C320 319 313 295 296 304C279 318 257 315 240 295C213 265 177 271 153 253C104 230 63 262 0 277Z',
+   18:'M0 0H680V225C606 219 589 246 555 270S510 299 445 304C373 302 352 332 290 326C190 303 161 260 89 277L0 286Z',
+   19:'M0 0H469C519 50 518 101 465 127C443 145 479 174 475 205S503 239 506 247C497 258 447 258 405 282S381 348 290 345C192 342 150 325 0 345Z',
+   20:'M0 0H680V155C606 176 610 208 568 231C538 248 500 239 471 274C442 303 418 307 393 303C372 300 359 270 329 274C296 281 281 281 246 263C193 246 129 219 0 243Z',
+   21:'M0 0H552C582 16 563 41 612 55S658 68 680 98V397H0Z',
+   walk:'M0 0H680V254C640 245 578 260 549 273C514 289 503 314 442 322C336 319 325 353 249 345C190 336 94 340 0 319Z'
+ };
+ const island=id==='19'?'M550 165c13-21 43-29 65-14 17 13 13 30-7 40-18 8-52 9-64-2z':id==='all'?'M575 200c10-20 42-29 64-14 16 12 12 30-9 37-18 6-50 4-59-9z':'';
+ const legendDays=Object.keys(lines).filter(d=>!walk||activeDay==='all'||activeDay===d);
+ const point=(a,b,d)=>{
+   const [x1,y1]=xy(a),[x2,y2]=xy(b);
+   const bend=ret?0:(a==='pier'||b==='pier')?12:8;
+   const path=`M${x1} ${y1}Q${(x1+x2)/2+bend} ${(y1+y2)/2-bend} ${x2} ${y2}`;
+   const ferry=id!=='walk'&&(a==='island'||b==='island');
+   return `<path d="${path}" stroke="#fff" stroke-width="6"/><path d="${path}" stroke="${days[d].color}" stroke-width="2.5" ${ret||walk||ferry?'stroke-dasharray="6 4"':''}/>`;
+ };
+ const lineSvg=legendDays.map(d=>{
+   const visited=new Set();return lines[d].slice(1).map((b,i)=>{const a=lines[d][i],k=[a,b].sort().join('|');if(visited.has(k))return '';visited.add(k);return point(a,b,d);}).join('');
+ }).join('');
+ const labelViews={all:[[11,25,'崖州'],[79,21,'海棠湾'],[66,89,'南 海']],18:[[16,27,'吉阳区'],[78,88,'大东海']],19:[[53,19,'海棠湾'],[78,86,'南 海']],20:[[14,21,'崖州'],[74,29,'三亚市区'],[71,89,'南 海']],21:[[10,58,'三亚'],[76,54,'海口 · 美兰'],[42,36,'海南环岛高铁']],walk:[[24,28,'大东海街区'],[73,91,'大东海湾']]};
+ const labels=labelViews[id].map(([x,y,l])=>`<span class="geo-label" aria-hidden="true" style="--x:${x}%;--y:${y}%">${l}</span>`).join('');
+ $('#map').innerHTML=`<div class="map-world" id="map-world"><svg class="base" viewBox="0 0 680 397" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="chart-grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#80a499" opacity=".21"/></pattern></defs><rect width="680" height="397" fill="#dcecef"/><path d="${coastByView[id]}" fill="#f4f5eb" stroke="#a8c9c1" stroke-width="2"/><path d="${island}" fill="#f4f5eb" stroke="#a8c9c1" stroke-width="2"/><rect width="680" height="397" fill="url(#chart-grid)"/>${walk?'<path d="M0 144Q102 125 223 153T475 178T680 164M195 30Q233 125 308 198T593 285M66 235Q180 218 326 245T680 224" fill="none" stroke="#dfdecf" stroke-width="3"/>':''}<g stroke-linecap="round" fill="none">${lineSvg}</g></svg>${labels}`+
+ Object.entries(pins).map(([k,[x,y,side]])=>{
+   const d=legendDays.find(n=>lines[n].includes(k)),p=pois[k];
+   const dot=k==='hotel'?'住':kinds[k]==='food'?'餐':k==='rail'||k==='meilan'?'站':k==='airport'?'飞':k==='pier'?'船':'●';
+   return `<button type="button" data-pin="${k}" data-side="${side}" class="pin${walk&&!d?' context':''}" aria-label="${esc(p.name)}" aria-pressed="false" style="--c:${k==='hotel'?'#4c5e73':days[d]?.color||'#52695f'};--x:${x}%;--y:${y}%"><span class="dot" aria-hidden="true">${dot}</span><span class="pin-label" aria-hidden="true">${esc(p.short)}</span></button>`;
+ }).join('')+'</div>';
+ $('#key').innerHTML=legendDays.map(d=>`<b style="--c:${days[d].color}"><i></i>${days[d].date}</b>`).join('')+(id==='all'?'<span>返程点「12/21」查看</span>':walk?'<span>酒店周边 · 虚线为步行顺序</span>':'');
+ document.querySelectorAll('[data-layer]').forEach(b=>{b.disabled=!Object.keys(pins).some(key=>kinds[key]===b.dataset.layer);b.title=b.disabled?'当前地图没有这类地点':'';});
+ applyFilters();setCamera(1,0,0);
+}
+function applyFilters(){
+ document.querySelectorAll('#map [data-pin]').forEach(b=>{const k=kinds[b.dataset.pin];b.hidden=!!k&&!visible[k];});
+ if(activePin&&$(`#map [data-pin="${activePin}"]`)?.hidden)showStop(null);
+}
+function showStop(key){
+ const p=pois[key];activePin=p?key:null;
+ $('#map').querySelectorAll('[data-pin]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pin===activePin)));
+ document.querySelectorAll('[data-jump]').forEach(b=>b.dataset.jump===activePin?b.setAttribute('aria-current','location'):b.removeAttribute('aria-current'));
+ if(!p){
+   const title=mapMode==='walk'?'大东海步行':activeDay==='all'?'12/18–21 · 行程总览':days[activeDay].title;
+   const desc=mapMode==='walk'?'从君亭酒店去海水浴场，以及两顿火锅的地点。点站点看详情，实际步行路线请打开高德。':activeDay==='all'?'12/18 大东海＋演唱会，12/19 蜈支洲岛＋后海，12/20 南山＋水果市场＋鹿回头。三晚都住君亭酒店；12/21 从海口美兰飞上海。':days[activeDay].tag;
+   $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">路线速览</span></div><h3 id="detail-title">${esc(title)}</h3><p class="description">${esc(desc)}</p><p class="hint">点地图上的站点，查看详情和高德导航。</p>`;
+   return;
+ }
+ const target=pois[p.dest||key];
+ const goLabel=p.dest?'导航到大陆码头':target.loc?'去这里':'打开高德选点导航';
+ const link=(url,text,kind,extra='')=>`<a class="btn ${extra}" data-amap="${kind}" href="${esc(url)}" target="_blank" rel="noopener">${text} ↗</a>`;
+ $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">地点详情</span><span class="tag">${key==='hotel'?'三晚住宿':p.dest?'岛上步行':key==='li'?'停航备选':key==='surf'?'集合点待定':'高德地图'}</span></div><h3 id="detail-title">${esc(p.name)}</h3><p class="meta">${esc(p.meta)}</p><p class="description">${esc(p.detail)}</p><div class="quick">${link(place(p,true),'高德看地点','place')}${link(travel(target,true,walkStops.has(key)),goLabel,'go','primary')}${link(place(p,false),'网页地图','web','web')}</div><p class="hint">${target.loc?'手机可尝试打开高德 App；没唤起就用网页地图。':'打开高德后选择匹配结果，再点「到这去」。'}</p>`;
+}
+const camera={scale:1,x:0,y:0,suppressUntil:0};
+const maxScale=4;
+const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
+function setCamera(scale,x,y){
+ const map=$('#map'),world=$('#map-world');if(!world)return;
+ camera.scale=clamp(scale,1,maxScale);
+ camera.x=clamp(x,map.clientWidth*(1-camera.scale),0);
+ camera.y=clamp(y,map.clientHeight*(1-camera.scale),0);
+ world.style.transform=`translate(${camera.x}px, ${camera.y}px) scale(${camera.scale})`;
+ world.style.setProperty('--pin-scale',1/camera.scale);
+ map.dataset.scale=String(camera.scale);
+ $('[data-zoom=in]').disabled=camera.scale>=maxScale;
+ $('[data-zoom=out]').disabled=camera.scale<=1;
+}
+function zoomAt(mult,px,py){
+ const next=clamp(camera.scale*mult,1,maxScale),f=next/camera.scale;
+ setCamera(next,px-(px-camera.x)*f,py-(py-camera.y)*f);
+}
+function bindCamera(){
+ const map=$('#map'),pointers=new Map();let start=null,dragged=false;
+ const point=e=>{const box=map.getBoundingClientRect();return [e.clientX-box.left,e.clientY-box.top];};
+ const measure=()=>{const [a,b]=pointers.values();return !b?{cx:a[0],cy:a[1],span:1}:{cx:(a[0]+b[0])/2,cy:(a[1]+b[1])/2,span:Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1]))};};
+ const snapshot=()=>{start=pointers.size?{...measure(),scale:camera.scale,x:camera.x,y:camera.y}:null;};
+ map.addEventListener('pointerdown',e=>{
+   if(e.button!==0||(pointers.size>=2&&!pointers.has(e.pointerId)))return;
+   if(!pointers.size)dragged=false;
+   pointers.set(e.pointerId,point(e));snapshot();
+   if(!e.target.closest('button'))map.setPointerCapture(e.pointerId);
+ });
+ map.addEventListener('pointermove',e=>{
+   if(!pointers.has(e.pointerId)||!start)return;
+   pointers.set(e.pointerId,point(e));
+   const {cx,cy,span}=measure();
+   if(!dragged&&pointers.size===1&&Math.hypot(cx-start.cx,cy-start.cy)<5)return;
+   if(!dragged||pointers.size===2){for(const pid of pointers.keys())if(!map.hasPointerCapture(pid))map.setPointerCapture(pid);}
+   dragged=true;map.classList.add('dragging');
+   const z=clamp(start.scale*span/start.span,1,maxScale),f=z/start.scale;
+   setCamera(z,cx-(start.cx-start.x)*f,cy-(start.cy-start.y)*f);
+ });
+ const end=e=>{
+   if(!pointers.delete(e.pointerId))return;
+   if(dragged)camera.suppressUntil=performance.now()+80;
+   if(!pointers.size)map.classList.remove('dragging');
+   snapshot();
+ };
+ window.addEventListener('pointerup',end);window.addEventListener('pointercancel',end);
+ map.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();zoomAt(Math.exp(-e.deltaY*0.008),...point(e));},{passive:false});
+ $('.zoom').addEventListener('click',e=>{
+   const action=e.target.closest('button')?.dataset.zoom;if(!action)return;
+   if(action==='reset')setCamera(1,0,0);
+   else zoomAt(action==='in'?1.33:1/1.33,map.clientWidth/2,map.clientHeight/2);
+ });
+ map.addEventListener('keydown',e=>{
+   if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();zoomAt(e.key==='-'?1/1.33:1.33,map.clientWidth/2,map.clientHeight/2);}
+   else if(e.key==='0'){e.preventDefault();setCamera(1,0,0);}
+   else if(e.key.startsWith('Arrow')&&camera.scale>1){e.preventDefault();setCamera(camera.scale,camera.x+(e.key==='ArrowLeft'?36:e.key==='ArrowRight'?-36:0),camera.y+(e.key==='ArrowUp'?36:e.key==='ArrowDown'?-36:0));}
+ });
+ window.addEventListener('resize',()=>setCamera(camera.scale,camera.x,camera.y));
+}
+init();
+</script>
+</body>
+</html>
