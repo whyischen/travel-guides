@@ -15,6 +15,7 @@
 .pin{--c:var(--teal);position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));width:44px;height:44px;border:0;background:transparent;display:grid;place-items:center;padding:0;cursor:pointer;border-radius:50%;z-index:1}.pin[aria-pressed=true],.pin:focus-visible{z-index:2}.pin.context:not([aria-pressed=true]){opacity:.65}.pin .dot{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px #143b355a;background:var(--c);color:#fff;font-size:11px;font-weight:800;line-height:1;pointer-events:none}.pin:hover .dot,.pin[aria-pressed=true] .dot{box-shadow:0 0 0 2px var(--c),0 2px 7px #143b3560}.pin-label{position:absolute;top:100%;left:50%;transform:translate(-50%,-9px);white-space:nowrap;font-weight:750;font-size:11px;color:#263a32;background:#fffffff0;padding:0 5px;border:1px solid #d8e4dc;border-radius:5px;pointer-events:none}.pin[data-side=up] .pin-label{top:auto;bottom:100%;transform:translate(-50%,9px)}.pin[data-side=right] .pin-label{left:calc(100% - 3px);top:50%;transform:translate(0,-50%)}.pin[data-side=left] .pin-label{left:3px;top:50%;transform:translate(-100%,-50%)}
 .detail{border-radius:15px;background:var(--panel);padding:13px 16px 14px;min-width:0;scroll-margin-block:10px}.detail-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.035em;color:var(--teal)}.tag{border-radius:999px;font-size:11px;font-weight:700;padding:1px 8px;background:#e4ede7;color:#255c4c;white-space:nowrap}.detail h3{font-size:18px;line-height:1.35;margin:4px 0 3px}.detail .meta{color:var(--muted);font-size:13px}.detail .description{font-size:14px;margin-top:4px}.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:43px;padding:5px 10px;border:1px solid #d1dfd6;border-radius:999px;text-decoration:none;font-size:12px;font-weight:720;background:#fff;color:#185243}.btn.primary{background:#186350;color:white;border-color:#186350}.btn:hover{background:#e8f2ec}.btn.primary:hover{background:#114b3d}.hint{color:var(--muted);font-size:11px;margin-top:6px}
 .schedule-head{display:flex;justify-content:space-between;align-items:baseline;gap:3px 10px;flex-wrap:wrap;margin:19px 0 7px}.schedule-head h2{font-size:20px}.schedule-head p{color:var(--muted);font-size:12px}.schedule{display:grid;gap:10px}.day-card{--c:var(--teal);border:1px solid var(--line);border-radius:15px;padding:13px 15px;min-width:0}.day-head{border-bottom:1px solid var(--line);padding-bottom:7px;margin-bottom:3px}.day-head .eyebrow{color:var(--c)}.day-head h3{font-size:17px;line-height:1.4}.day-head p{color:var(--muted);font-size:12px;margin-top:2px}.rows{list-style:none;margin:0;padding:0}.rows li{display:grid;grid-template-columns:4.7em minmax(0,1fr) 41px;gap:7px;align-items:start;padding:6px 0}.rows li+li{border-top:1px solid #edf0ed}.time{font-size:12px;font-weight:730;font-variant-numeric:tabular-nums;color:var(--c);padding-top:3px;overflow-wrap:anywhere}.stop-name{background:none;border:0;cursor:pointer;text-align:left;padding:0;font-weight:750;line-height:1.45;text-decoration:underline;text-decoration-color:#9fbbb0;text-underline-offset:3px}.stop-name:hover,.stop-name[aria-current=location]{color:var(--teal)}.row-copy{color:var(--muted);font-size:13px;margin-top:3px}.row-go{width:41px;height:41px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-decoration:none;color:var(--teal);font-size:17px}.row-go:hover{background:var(--chip)}.day-note{background:var(--panel);margin-top:6px;padding:7px 9px;border-radius:8px;font-size:12px}.day-alt{margin-top:7px;padding-top:6px;border-top:1px dashed var(--line);color:var(--muted);font-size:12px;line-height:1.75}.day-alt .alt-tag{font-size:11px;font-weight:700;margin-right:7px;opacity:.75}.day-alt .stop-name{font-size:12px;font-weight:650;color:var(--muted);text-decoration-color:#c9d4cd}.dp-link{font-size:11px;font-weight:700;color:var(--teal);text-decoration:none;margin-left:7px;white-space:nowrap}.dp-link:hover{text-decoration:underline}.day-alt .dp-link{color:var(--muted);margin-left:4px;margin-right:2px}.day-note a,.notes a{font-weight:700;color:var(--teal);text-underline-offset:3px}
+.food-pick{margin:7px 0 2px}.food-pick a{display:inline-block;max-width:min(100%,175px);vertical-align:top}.food-pick img{display:block;width:100%;height:auto;border-radius:9px}.food-pick figcaption{color:var(--muted);font-size:11px;line-height:1.4;margin-top:3px}
 .notes{display:grid;gap:8px;margin-top:20px}.notes>h2{font-size:19px}.notes section{padding:10px 14px;border-radius:12px;background:var(--panel)}.notes h3{font-size:15px}.notes p{color:var(--muted);font-size:13px;margin-top:3px}.sources,.footer{font-size:12px;margin-top:14px;color:var(--muted)}.sources summary{cursor:pointer;font-weight:700}.sources ul{padding-left:20px}.sources a{text-underline-offset:2px}
 @media(max-width:640px){.wrap{padding-top:14px}.tabs{gap:5px;margin-bottom:10px}.tab{padding:7px 2px;text-align:center;min-height:46px;border-radius:9px}.tab::before{display:none}.tab-date{font-size:12px}.tab-name{font-size:11px}.map-frame{height:clamp(335px,45svh,440px);border-radius:14px}.layers button{min-height:34px;padding:0 7px;font-size:12px}.seg button{min-height:34px;padding:0 10px;font-size:12px}.map-foot{line-height:1.4}.geo-label{font-size:10px}.pin-label{font-size:10px}.pin .dot{width:24px;height:24px}}
 @media(max-width:369px){.wrap{padding-inline:11px}.tab-name{font-size:10px}.map-toolbar{column-gap:4px}.layers{gap:3px}.layers button{padding-inline:6px}.tab{padding-inline:1px}.day-card{padding-inline:11px}.rows li{grid-template-columns:4.2em minmax(0,1fr) 36px}.row-go{width:36px;height:40px}.pin-label{max-width:78px;overflow:hidden;text-overflow:ellipsis}}
@@ -53,13 +54,14 @@
 <section><h3>菠萝蜜现场寄，返程不带着走</h3><p>20 日下午在港华市场（商品街一巷 16 号）水果街买菠萝蜜寄上海，就在六巷姐糖水旁边。21 日高铁到美兰站，按票面航站楼办值机、托运和安检，有时间再逛机场。</p></section>
 </div>
 <details class="sources"><summary>行前复核与资料入口</summary><ul>
+<li><a href="https://www.xiaohongshu.com/s/dot?dot_share_id=6b1f88b12af5000000000000" target="_blank" rel="noopener">小红书点点 · 三亚行程最终版</a>｜餐饮推荐与配图来源。</li>
 <li><a href="https://detail.damai.cn/item.htm?id=1065510412698" target="_blank" rel="noopener">大麦 · 周杰伦三亚场</a>｜场次、入场与临时通知以票务和主办方为准。</li>
 <li><a href="https://www.visitsanya.com/zh/destination/%E5%A4%A7%E4%B8%9C%E6%B5%B7" target="_blank" rel="noopener">三亚旅发局 · 大东海</a> / <a href="https://www.visitsanya.com/zh/destination/%E5%8D%97%E5%B1%B1%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8%E5%8C%BA" target="_blank" rel="noopener">南山文化旅游区</a> / <a href="https://coach.wuzhizhou.com/ticket/" target="_blank" rel="noopener">蜈支洲岛票务</a>｜当天泳区、停航和预约以现场通知为准。</li>
 <li><a href="https://www.visitsanya.com/zh/22688.html" target="_blank" rel="noopener">三亚旅发局 · 水果市场与打包寄送</a></li>
 <li><a href="https://www.12306.cn/index/" target="_blank" rel="noopener">铁路 12306</a> / <a href="https://www.csair.com/" target="_blank" rel="noopener">中国南方航空</a>｜铁路时刻为 12/13 查询，未订票；航班 12:15 按提供的行程，起飞时间及航站楼以票面与航司通知为准。</li>
 </ul></details>
 <p class="footer">2026 年 12 月 · 三亚 → 海口美兰 → 上海</p>
-<noscript><section class="panel day-card"><h2>行程速览</h2><p>12/18：君亭酒店（三亚大东海店）寄行李 → 三胜乾老牌文昌鸡（商品街二巷 16 号，午市到 14:00）→ 大东海海水浴场 → 15:30 椰几清补凉垫小吃 → 16:00 左右出发，19:00 白鹭体育场周杰伦演唱会。</p><p>12/19：08:00 出发，途中博后村麦锦记后安粉 → 09:15 蜈支洲岛大陆游客码头 → 上岛 → 13:00 左右去排离岛船 → 后海冲浪或散步 → 大东海糟粕醋火锅。停航改槟榔谷。</p><p>12/20：08:00 昇记肠粉王（旺毫巷 6 号 / 07:00–13:00，可换阿三靓汤或正合中西茶店）→ 09:00 出发去南山文化旅游区 → 港华市场（商品街一巷 16 号）买菠萝蜜寄上海 → 六巷姐糖水（可选）→ 16:30 鹿回头入口 → 19:00 87号渔船海鲜大排档（椰梦长廊店）。备选见页面下方清单。</p><p>12/21：三亚站 → 美兰站，建议 C7308 07:40–08:59 → 海口美兰机场，CZ6685 12:15 飞上海。启用 JavaScript 可用示意地图和高德按钮。</p></section></noscript>
+<noscript><section class="panel day-card"><h2>行程速览</h2><p>12/18：君亭酒店（三亚大东海店）寄行李 → 三胜乾老牌文昌鸡（商品街二巷 16 号，午市到 14:00）→ 大东海海水浴场 → 14:45 红海巷玉姐抱罗粉或梅姐小吃 → 椰几清补凉或李姐炒冰（二选一） → 16:00 左右出发，19:00 白鹭体育场周杰伦演唱会。</p><p>12/19：08:00 出发，途中博后村麦锦记后安粉 → 09:15 蜈支洲岛大陆游客码头 → 上岛 → 13:00 左右去排离岛船 → 后海冲浪或散步 → 大东海糟粕醋火锅。停航改槟榔谷。</p><p>12/20：08:00 正合中西茶店（河西路 219 号，可换阿三靓汤）→ 08:45 出发去南山文化旅游区 → 园内或回市区吃简餐 → 港华市场（商品街一巷 16 号）买菠萝蜜寄上海 → 六巷姐糖水（可选）→ 16:30 鹿回头入口 → 19:00–19:30 87号渔船海鲜大排档（椰梦长廊店）。备选见页面下方清单。</p><p>12/21：三亚站 → 美兰站，建议 C7308 07:40–08:59 → 海口美兰机场，CZ6685 12:15 飞上海。启用 JavaScript 可用示意地图和高德按钮。</p></section></noscript>
 </main>
 <script>
 'use strict';
@@ -75,15 +77,18 @@ const pois={
  hotpot:{name:'文昌小老弟糟粕醋（大东海店）',short:'糟粕醋',dp:'文昌小老弟糟粕醋',meta:'大东海 · 榆亚路大菠萝广场南区 3 楼｜10:00–22:00',query:'文昌小老弟糟粕醋 大东海店 三亚',detail:'19 日晚回大东海吃。汤底酸辣带酒香，先喝汤再下文昌鸡和海鲜；回得晚先电话确认接待时间。'},
  li:{name:'海南槟榔谷黎苗文化旅游区',short:'槟榔谷',meta:'保亭 · 停航备选',city:'保亭',query:'海南槟榔谷黎苗文化旅游区 游客中心',detail:'蜈支洲岛停航才换这条线。看黎锦、了解黎苗文化；不是冲浪后的追加项目。'},
  temple:{name:'南山文化旅游区 · 游客中心',short:'南山游客中心',meta:'崖州区 · 南山文化旅游区',loc:[109.209416,18.303353],detail:'上午先看海上观音，再去南山寺。导航先到游客中心，园内按步行或接驳指引走。'},
- changfen:{name:'昇记肠粉王',short:'昇记肠粉',dp:'昇记正宗普宁肠粉王',meta:'天涯区 · 解放路汽车站南侧旺毫巷 6 号｜07:00–13:00',query:'昇记正宗普宁肠粉王 旺毫巷6号 三亚',tag:'备选',detail:'20 日早餐的默认选项，只做早午市，在去南山的路上。不想跑解放路就换阿三靓汤或正合中西茶店。小份量足，两人点一份肠粉加一份蒸面就够；巷子深，跟着导航走到底。'},
  market:{name:'港华农贸市场 · 水果街',short:'港华市场',dp:'港华农贸市场',meta:'吉阳区 · 商品街一巷 16 号｜水果街 08:00–23:30',query:'港华农贸市场 商品街一巷16号 三亚',detail:'20 日买菠萝蜜并现场寄上海。水果街在港华商业广场一层，摊主可代联系快递；问清按整果还是净果肉称重、运费和到货时间，收好单号。'},
- sweet:{name:'六巷姐糖水小吃',short:'六巷姐糖水',dp:'六巷姐临高糖水小吃',meta:'吉阳区 · 临春河路 75 号｜11:30–21:00，常在 17:00 前售罄',query:'六巷姐临高糖水小吃 临春河路75号 三亚',detail:'20 日买完菠萝蜜顺路走过去，约 700 米。虾饼配冰镇水果茶或椰奶糖水；不想吃就跳过，不影响 16:30 去鹿回头。'},
+ sweet:{name:'六巷姐糖水小吃',short:'六巷姐糖水',dp:'六巷姐临高糖水小吃',meta:'吉阳区 · 临春河路 75 号｜安排在下午，售罄就跳过',query:'六巷姐临高糖水小吃 临春河路75号 三亚',detail:'20 日买完菠萝蜜顺路走过去，约 700 米。虾饼配冰镇水果茶或椰奶糖水；不想吃就跳过，不影响 16:30 去鹿回头。'},
  bbq:{name:'疍家人黄记海鲜烧烤',short:'黄记烧烤',dp:'疍家人黄记海鲜烧烤',meta:'天涯区 · 胜利路鸿港市场内｜19:00–02:00',query:'疍家人黄记海鲜烧烤 鸿港市场 三亚',tag:'备选',detail:'夜宵档，可替 20 日晚餐或 19 日夜里加一顿。招牌是酸鱼汤和烤鱼丸，市场里不起眼的角落；19:00 后才出摊。'},
- boaty:{name:'87号渔船 · 海鲜大排档（椰梦长廊店）',short:'87号渔船',dp:'87号渔船海鲜大排档',meta:'天涯区 · 金鸡岭路三亚湾路口兰海花园｜11:00–22:00',query:'87号渔船海鲜大排档 椰梦长廊店 三亚',detail:'20 日晚餐，从鹿回头下山后过去。和乐蟹三种做法、蚝仔捞饭、炭烤海鲜是招牌，一楼海鲜池现点现捞，人均 100 左右；22:00 打烊，别在鹿回头待太晚。另有亚龙湾店（亚泰商业中心），19 日从后海回大东海时顺路。'},
+ boaty:{name:'87号渔船 · 海鲜大排档（椰梦长廊店）',short:'87号渔船',dp:'87号渔船海鲜大排档',meta:'天涯区 · 金鸡岭路三亚湾路口兰海花园｜11:00–22:00',query:'87号渔船海鲜大排档 椰梦长廊店 三亚',detail:'20 日晚餐，从鹿回头下山后过去。可点黑胡椒炒蟹、蚝仔捞饭，一楼海鲜池现点现捞，人均 100 左右；22:00 打烊，别在鹿回头待太晚。19 日若想在回酒店前吃海鲜，可选另一家亚龙湾店。'},
+ boatyYalong:{name:'87号渔船 · 海鲜大排档（亚龙湾店）',short:'87号渔船·亚龙湾店',dp:'87号渔船海鲜大排档 亚龙湾',meta:'吉阳区 · 亚泰商业中心',query:'87号渔船海鲜大排档 亚龙湾店 亚泰商业中心 三亚',tag:'备选',detail:'19 日晚餐备选，从后海回大东海途中想吃海鲜时选亚龙湾店；20 日鹿回头后安排的是椰梦长廊店。'},
  asan:{name:'阿三靓汤（商品街店）',short:'阿三靓汤',dp:'阿三靓汤',meta:'吉阳区 · 商品街大道 93-4 号｜全天营业',query:'阿三靓汤 商品街大道93-4号 三亚',tag:'备选',detail:'本地老牌粉店，粉汤猪骨汤底清甜，腌抱罗粉卤汁浓稠。离港华市场约 600 米，20 日早午餐或下午都能填。旗舰店在月川中路，只开 06:30–12:00。'},
- yeji:{name:'椰几·清补凉（大东海店）',short:'椰几清补凉',dp:'椰几清补凉',meta:'大东海 · 榆亚路 99-1 号东海明珠嘉园一楼（夏日百货斜对面）｜10:30–24:00',query:'椰几清补凉 大东海店 榆亚路99-1号 三亚',detail:'18 日演唱会前垫一顿小吃，从酒店步行可达。椰奶清补凉、榴莲炒冰、椰子冻是招牌，也有陵水酸粉、无骨酸辣鸡爪、咖喱鱼丸这类咸口小吃。吃完 16:00 出发不耽误。'},
- lijie:{name:'老字号李姐炒冰（夏日百货店）',short:'李姐炒冰',dp:'老字号李姐炒冰',meta:'大东海 · 榆亚路夏日百货 1 层｜10:00–22:00',query:'老字号李姐炒冰 夏日百货 三亚',tag:'备选',detail:'开了十几年的小摊，芒果炒冰、榴莲炒冰用新鲜水果现榨现炒，分量足，两人点一份就够。店面小、座位简陋，买完带走。'},
- zhenghe:{name:'正合中西茶店（老爸茶）',short:'正合老爸茶',dp:'正合中西茶店',meta:'天涯区 · 河西路 219 号（春园海鲜广场一带）｜07:30–17:30',query:'正合中西茶店 河西路219号 三亚',tag:'备选',detail:'本地人常去的老爸茶，冰豆花、萝卜糕、叉烧包、炸鸡翅，可以坐很久。注意不在大东海，在市区河西，离大东海约 5 公里；17:00 后点心基本售罄。'},
+ yujie:{name:'玉姐抱罗粉',short:'玉姐抱罗粉',dp:'玉姐抱罗粉',meta:'大东海 · 红海巷，夏日百货对面一带',query:'玉姐抱罗粉 红海巷 大东海 三亚',detail:'小红书推荐牛肉抱罗粉。两人分一碗，或换同一带的梅姐小吃。'},
+ meijie:{name:'梅姐小吃店（红海巷店）',short:'梅姐小吃',dp:'梅姐小吃店 红海巷',meta:'大东海 · 红海巷，夏日百货对面一带',query:'梅姐小吃店 红海巷 大东海 三亚',tag:'备选',detail:'可替换玉姐，买一份炒粉或虾饼，两人分着吃。配图来自原分享的红海巷推荐。'},
+ laoyan:{name:'老盐记',short:'老盐记',meta:'路过门店可外带',query:'老盐记 三亚',tag:'顺路可选',detail:'想喝饮料就买一杯老盐水果茶，遇到门店再买。'},
+ yeji:{name:'椰几·清补凉（大东海店）',short:'椰几清补凉',dp:'椰几清补凉',meta:'大东海 · 榆亚路 99-1 号东海明珠嘉园一楼（夏日百货斜对面）｜10:30–24:00',query:'椰几清补凉 大东海店 榆亚路99-1号 三亚',detail:'18 日逛完红海巷可顺路外带，从酒店也可步行到。椰奶清补凉、榴莲炒冰、椰子冻是招牌，也有陵水酸粉、无骨酸辣鸡爪、咖喱鱼丸这类咸口小吃。排队就跳过，给取证件和打车留时间。'},
+ lijie:{name:'老字号李姐炒冰（夏日百货店）',short:'李姐炒冰',dp:'老字号李姐炒冰',meta:'大东海 · 榆亚路夏日百货 1 层｜10:00–22:00',query:'老字号李姐炒冰 夏日百货 三亚',tag:'备选',detail:'开了十几年的小摊，芒果炒冰、榴莲炒冰用新鲜水果现榨现炒，分量足，两人点一份就够。演唱会前可替换椰几，散场后可能赶不上营业。'},
+ zhenghe:{name:'正合中西茶店（老爸茶）',short:'正合老爸茶',dp:'正合中西茶店',meta:'天涯区 · 河西路 219 号（春园海鲜广场一带）｜07:30–17:30',query:'正合中西茶店 河西路219号 三亚',detail:'20 日早餐，从大东海酒店打车到河西路 219 号。可点萝卜糕、叉烧包或怀旧面包点心，吃完直接打车去南山。'},
  haoshu:{name:'豪叔椰冰',short:'豪叔椰冰',dp:'豪叔椰冰',meta:'地址待核｜公开信息只查到亚龙湾滨海世界店、海棠湾海昌不夜城店',query:'豪叔椰冰 三亚',tag:'备选',detail:'榴莲椰奶冰、经典椰冰。你给的大菠萝商场（1 号港湾城，榆亚路 136 号）没查到对应门店，出发前在高德搜一下；确认在亚龙湾的话，19 日从后海回程可以顺路。'},
  night:{name:'第一市场夜市',short:'第一市场夜市',dp:'第一市场夜市',meta:'天涯区 · 新建街 155 号｜18:00–24:00',query:'第一市场夜市 新建街155号 三亚',tag:'备选',detail:'烤生蚝、炒冰、炒粉一类的老夜市，18:00 后才热闹。在市区西部，离大东海约 5 公里；20 日下午买菠萝蜜的港华夜市（商品街一巷）离大东海更近。'},
  yanjiang:{name:'沿江海南菜 · 文昌鸡祖师爷（大东海店）',short:'沿江海南菜',dp:'沿江海南菜',meta:'大东海 · 榆亚路一号港湾城大菠萝一楼南区｜11:00–14:00，17:00–21:00',query:'沿江海南菜 大东海店 三亚',tag:'备选',detail:'老字号海南菜，双拼文昌鸡、海南鸡饭、黄灯笼酸豆酱蒸鲳鱼。离酒店近，步行可达，但在大菠萝商场一楼；午市 14:00 结束。'},
@@ -95,30 +100,30 @@ const pois={
 };
 const days={
  '18':{date:'12/18',weekday:'周五',tab:'看海·演唱会',title:'大东海＋周杰伦',color:'#a84c2c',tag:'先在海边放松，进场时间不压缩。',init:'concert',
- rows:[['上午','hotel','抵达后先寄行李，客房未好也不必等。'],['12:30','wenchang','两人午餐；从大东海打车约 10 分钟，午市 14:00 结束，吃完打车回海边。'],['午后','beach','回大东海浴场，玩约 1 小时，再回酒店换衣休息。'],['15:30','yeji','出发前垫一顿小吃：大东海步行可达，椰奶清补凉、炒冰、椰子冻、鸡爪鱼丸都有。'],['16:00 左右','concert','去程打车或坐当天合适的接驳；19:00 开唱。散场后按指引去上车点。']],
- note:'如果抵达延误，先减海边时间，不为了多玩压缩进场。',
- alts:[['午餐',['yanjiang','diadia']],['小吃',['lijie']]]},
+ rows:[['上午','hotel','抵达后先寄行李，客房未好也不必等。'],['12:30','wenchang','两人午餐；从大东海打车约 10 分钟，午市 14:00 结束，吃完打车回海边。'],['13:45 左右','beach','回大东海浴场散步，给回酒店换衣和去红海巷留时间。'],['14:45 左右','yujie','夏日百货对面红海巷，两人分一碗牛肉抱罗粉，或在梅姐买份炒粉或虾饼。午餐吃得多可跳过。'],['15:20 左右','yeji','有空就外带一份清补凉，或换李姐炒冰，二选一。'],['16:00 左右','concert','去程打车或坐当天合适的接驳；19:00 开唱。散场后按指引去上车点。']],
+ note:'15:40 左右回酒店取证件、准备叫车。排队就跳过甜品，16:00 左右出发。李姐放在出发前，散场后按交通指引回酒店。',
+ alts:[['午餐',['yanjiang','diadia']],['红海巷',['meijie']],['甜品与饮品',['lijie','laoyan']]]},
  '19':{date:'12/19',weekday:'周六',tab:'上岛·冲浪',title:'蜈支洲岛＋后海冲浪',color:'#0b715c',tag:'最满的一天，不再叠加潜水。',init:'pier',
- rows:[['08:00','houan','从君亭打车出发，途中在博后村吃后安粉，约 20 分钟。'],['09:15 左右','pier','到大陆侧码头，带泳衣、换洗衣物和防晒。'],['上午','island','乘船上岛，逛情人桥和沙滩；简餐后约 13:00 开始排离岛船。'],['下午','surf','两人入门课，开课时间听教练按海况安排。来不及就留在后海村散步。'],['晚餐','hotpot','回到大东海吃糟粕醋。']],
- note:'粉摊 06:00 开、卖完就收，8 点出发吃得到。景区停航时换成 <button type="button" class="stop-name" data-jump="li">槟榔谷看黎锦</button>；只取消冲浪就保留上岛，下午改散步。',
- alts:[['晚餐',[['boaty','87号渔船·亚龙湾店']]]]},
+ rows:[['08:00','houan','从君亭打车出发，途中在博后村吃后安粉，约 20 分钟。'],['09:15 左右','pier','到大陆侧码头，带泳衣、换洗衣物和防晒。'],['上午','island','乘船上岛，逛情人桥和沙滩；简餐后约 13:00 开始排离岛船。'],['下午','surf','离岛后在后海上两人入门课，开课时间按返船和海况安排。来不及就留在后海村散步。'],['18:30–19:30','hotpot','冲浪或散步结束后从后海打车回大东海，在大菠萝广场南区 3 楼吃糟粕醋，再回酒店。']],
+ note:'早餐预留约 20 分钟，码头到达时段随路况和排队调整。景区停航时换成 <button type="button" class="stop-name" data-jump="li">槟榔谷看黎锦</button>；只取消冲浪就保留上岛，下午改散步。',
+ alts:[['晚餐',['boatyYalong']]]},
  '20':{date:'12/20',weekday:'周日',tab:'南山·日落',title:'南山寺＋菠萝蜜＋鹿回头',color:'#354f88',tag:'先走远路，下午回到市区。',init:'temple',
- rows:[['08:00','changfen','解放路汽车站南侧旺毫巷，只做早午市；不想跑就换下面的备选。'],['09:00 左右','temple','打车去南山，约 1 小时；看海上观音、逛南山寺，13:30 前回市区。'],['14:30–15:30','market','商品街一巷 16 号 / 水果街 08:00–23:30。挑菠萝蜜，打包寄上海。'],['买完水果','sweet','步行约 700 米去吃糖水，可选；不吃也不挤占鹿回头的时间。'],['16:30 左右','sunset','到景区入口，留出上山时间；约 18:10 日落，天气好可等亮灯。'],['19:00','boaty','下山后去三亚湾金鸡岭路吃海鲜大排档，22:00 打烊。']],
- note:'南山只留约 3.5 小时，优先海上观音和南山寺。逛久了就改酒店附近能代寄的水果店，不为买水果错过日落。',
- alts:[['早餐',['asan','zhenghe']],['糖水',['haoshu','lijie']],['晚餐',['bbq','night']]]},
+ rows:[['08:00 左右','zhenghe','07:40 左右从君亭打车，08:00 左右到河西路 219 号，点两三样茶点。'],['08:45 左右','temple','从茶店打车去南山，车程预留约 1 小时；先看海上观音，再逛南山寺。'],['12:30–13:30',null,'在南山园内吃简餐，13:15 左右出园；也可提早出园，回市区先吃饭再去港华市场。'],['14:30–15:30','market','商品街一巷 16 号 / 水果街 08:00–23:30。挑菠萝蜜，打包寄上海。'],['15:30 左右','sweet','买完水果步行约 700 米去吃虾饼和糖水；时间紧或已售罄就直接去鹿回头。'],['16:30 左右','sunset','到景区入口，留出上山时间；约 18:10 日落，天气好可等亮灯。'],['19:00–19:30','boaty','鹿回头下山后打车去椰梦长廊店，可先点黑胡椒炒蟹和蚝仔捞饭。']],
+ note:'午后从南山回市区要留车程。晚了先跳过糖水，必要时找酒店附近的水果店代寄，16:30 左右到鹿回头入口。',
+ alts:[['早餐',['asan']],['饮品',['laoyan']],['晚餐',['bbq','night']]]},
  '21':{date:'12/21',weekday:'周一',tab:'海口返程',title:'高铁到美兰，再飞上海',color:'#6b576e',tag:'去海口美兰机场，不去三亚凤凰机场。',init:'rail',
  rows:[['06:35 左右','hotel','搭推荐车次的话，这个时段退房后打车。坐备选早车则再提前约半小时。'],['07:40','rail','推荐 C7308：07:40 三亚 → 08:59 美兰。备选 C7342：07:10 → 08:39。'],['08:59','meilan','到美兰站后按指引步行去航站楼。'],['12:15','airport','CZ6685 海口飞上海。先走值机、托运和安检流程，有余量再逛机场。']],
  note:'建议车次不是已订车票。<a href="https://www.12306.cn/index/" target="_blank" rel="noopener">去 12306 复核车次和余票 ↗</a>'}
 };
 const layouts={
  all:{pins:{hotel:[55,68,'right'],concert:[54,24,'right'],pier:[76,36,'up'],island:[89,50,'up'],temple:[16,39,'up'],market:[43,54,'up'],sunset:[42,76,'left']},lines:{18:['hotel','concert'],19:['hotel','pier','island'],20:['temple','market','sunset']}},
- 18:{pins:{hotel:[45,56,'left'],wenchang:[34,40,'up'],beach:[67,72,'right'],yeji:[55,63,'right'],concert:[59,24,'right']},lines:{18:['hotel','wenchang','beach','hotel','yeji','concert']}},
+ 18:{pins:{hotel:[45,56,'left'],wenchang:[34,40,'up'],beach:[67,72,'right'],yujie:[61,48,'right'],yeji:[56,67,'left'],concert:[59,24,'right']},lines:{18:['hotel','wenchang','beach','yujie','yeji','hotel','concert']}},
  19:{pins:{hotel:[25,71,'left'],houan:[45,53,'up'],pier:[63,37,'up'],island:[85,43,'up'],surf:[70,61,'right'],hotpot:[41,78,'right']},lines:{19:['hotel','houan','pier','island','pier','surf','hotpot']}},
- 20:{pins:{hotel:[73,61,'right'],changfen:[32,43,'up'],temple:[14,34,'up'],boaty:[26,29,'up'],market:[64,44,'up'],sweet:[72,33,'right'],sunset:[60,72,'left']},lines:{20:['hotel','changfen','temple','market','sweet','sunset','boaty']}},
+ 20:{pins:{hotel:[73,61,'right'],zhenghe:[39,52,'down'],temple:[14,34,'up'],boaty:[26,29,'up'],market:[64,44,'up'],sweet:[72,33,'right'],sunset:[60,72,'left']},lines:{20:['hotel','zhenghe','temple','market','sweet','sunset','boaty']}},
  21:{pins:{hotel:[15,69,'up'],rail:[35,57,'up'],meilan:[62,40,'up'],airport:[83,31,'up']},lines:{21:['hotel','rail','meilan','airport']}},
  walk:{pins:{hotel:[34,38,'up'],hotpot:[66,52,'right'],beach:[71,72,'up']},lines:{18:['hotel','beach','hotel'],19:['hotel','hotpot']}}
 };
-const kinds={hotel:'stay',wenchang:'food',beach:'sight',concert:'sight',island:'sight',surf:'sight',hotpot:'food',houan:'food',changfen:'food',sweet:'food',boaty:'food',bbq:'food',asan:'food',yeji:'food',lijie:'food',zhenghe:'food',haoshu:'food',night:'food',yanjiang:'food',diadia:'food',li:'sight',temple:'sight',market:'sight',sunset:'sight'};
+const kinds={hotel:'stay',wenchang:'food',beach:'sight',concert:'sight',island:'sight',surf:'sight',hotpot:'food',houan:'food',yujie:'food',meijie:'food',laoyan:'food',sweet:'food',boaty:'food',boatyYalong:'food',bbq:'food',asan:'food',yeji:'food',lijie:'food',zhenghe:'food',haoshu:'food',night:'food',yanjiang:'food',diadia:'food',li:'sight',temple:'sight',market:'sight',sunset:'sight'};
 const $=s=>document.querySelector(s);
 const cityCode={'三亚':'460200','海口':'460100','保亭':'469029'};
 const esc=s=>String(s).replace(/[&<>'"]/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[k]));
@@ -130,6 +135,25 @@ const travel=(p,app,walk=false)=>p.loc?amap('navigation',{to:[...p.loc,p.name].j
 const dpHost=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)?'https://m.dianping.com':'https://www.dianping.com';
 const dpUrl=p=>dpHost+'/search/keyword/345/0_'+encodeURIComponent(p.dp);
 const dpLink=p=>p.dp?`<a class="dp-link" href="${esc(dpUrl(p))}" target="_blank" rel="noopener" aria-label="${esc(p.name+'：在大众点评搜索')}">点评</a>`:'';
+const foodSource='https://www.xiaohongshu.com/s/dot?dot_share_id=6b1f88b12af5000000000000';
+const foodPhotos={
+ wenchang:['文昌鸡煲',327,314],
+ meijie:['红海巷推荐图中的汤粉和小吃',441,540],
+ yeji:['椰奶清补凉',327,327],
+ lijie:['水果炒冰',405,540],
+ houan:['后安粉',326,326],
+ hotpot:['文昌小老弟糟粕醋门店招牌',327,327],
+ zhenghe:['老爸茶茶点',329,326],
+ boaty:['蚝仔捞饭',327,325],
+ asan:['阿三靓汤的粉和配料',327,327],
+ laoyan:['老盐水果茶',327,326]
+};
+function foodPhoto(key){
+ const photo=foodPhotos[key];
+ if(!photo)return '';
+ const [alt,width,height]=photo;
+ return `<figure class="food-pick"><a href="${foodSource}" target="_blank" rel="noopener" aria-label="${esc(alt+'：打开小红书原分享')}"><img src="./food/${key}.webp" alt="${esc(alt)}" width="${width}" height="${height}" loading="lazy" decoding="async"></a><figcaption>小红书推荐图</figcaption></figure>`;
+}
 const walkStops=new Set(['beach','hotpot','airport']);
 const ids=Object.keys(days).sort();
 const tabLabel={all:'全部日期',18:'看海 · 演唱会',19:'上岛 · 冲浪',20:'南山 · 日落',21:'海口返程'};
@@ -142,7 +166,7 @@ function renderTabs(){
 function renderSchedule(){
  const altBtn=k=>{const [key,name]=Array.isArray(k)?k:[k,pois[k].short];return `<button type="button" class="stop-name" data-jump="${key}">${esc(name)}</button>${dpLink(pois[key])}`;};
  const altHtml=d=>d.alts?`<div class="day-alt"><span class="alt-tag">备选</span>${d.alts.map(([label,keys])=>`${esc(label)} ${keys.map(altBtn).join(' / ')}`).join(' · ')}</div>`:'';
- $('#schedule').innerHTML=ids.map(id=>{const d=days[id];return `<article id="day-${id}" class="day-card" style="--c:${d.color}"><header class="day-head"><p class="eyebrow">${d.date} · ${d.weekday}</p><h3>${d.title}</h3><p>${d.tag}</p></header><ol class="rows">${d.rows.map(([t,key,copy])=>{const p=pois[key],target=pois[p.dest||key];return `<li><span class="time">${t}</span><div><button type="button" class="stop-name" data-jump="${key}">${esc(p.name)}</button>${dpLink(p)}<p class="row-copy">${esc(copy)}</p></div><a class="row-go" aria-label="${esc(p.dest?'导航到大陆码头':p.name+'：打开高德') }" href="${esc(travel(target,true,walkStops.has(key)))}" target="_blank" rel="noopener">↗</a></li>`;}).join('')}</ol><div class="day-note">${d.note}</div>${altHtml(d)}</article>`;}).join('');
+ $('#schedule').innerHTML=ids.map(id=>{const d=days[id];return `<article id="day-${id}" class="day-card" style="--c:${d.color}"><header class="day-head"><p class="eyebrow">${d.date} · ${d.weekday}</p><h3>${d.title}</h3><p>${d.tag}</p></header><ol class="rows">${d.rows.map(([t,key,copy])=>{if(!key)return `<li><span class="time">${t}</span><div><strong>午餐</strong><p class="row-copy">${esc(copy)}</p></div></li>`;const p=pois[key],target=pois[p.dest||key];return `<li><span class="time">${t}</span><div><button type="button" class="stop-name" data-jump="${key}">${esc(p.name)}</button>${dpLink(p)}<p class="row-copy">${esc(copy)}</p>${foodPhoto(key)}</div><a class="row-go" aria-label="${esc(p.dest?'导航到大陆码头':p.name+'：打开高德') }" href="${esc(travel(target,true,walkStops.has(key)))}" target="_blank" rel="noopener">↗</a></li>`;}).join('')}</ol><div class="day-note">${d.note}</div>${altHtml(d)}</article>`;}).join('');
 }
 function init(){
  renderTabs();renderSchedule();
@@ -246,7 +270,7 @@ function showStop(key){
  const target=pois[p.dest||key];
  const goLabel=p.dest?'导航到大陆码头':target.loc?'去这里':'打开高德选点导航';
  const link=(url,text,kind,extra='')=>`<a class="btn ${extra}" data-amap="${kind}" href="${esc(url)}" target="_blank" rel="noopener">${text} ↗</a>`;
- $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">地点详情</span><span class="tag">${p.tag||(key==='hotel'?'三晚住宿':p.dest?'岛上步行':key==='li'?'停航备选':key==='surf'?'集合点待定':'高德地图')}</span></div><h3 id="detail-title">${esc(p.name)}</h3><p class="meta">${esc(p.meta)}</p><p class="description">${esc(p.detail)}</p><div class="quick">${link(place(p,true),'高德看地点','place')}${link(travel(target,true,walkStops.has(key)),goLabel,'go','primary')}${link(place(p,false),'网页地图','web','web')}${p.dp?link(dpUrl(p),'大众点评','dp'):''}</div><p class="hint">${target.loc?'手机可尝试打开高德 App；没唤起就用网页地图。':'打开高德后选择匹配结果，再点「到这去」。'}</p>`;
+ $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">地点详情</span><span class="tag">${p.tag||(key==='hotel'?'三晚住宿':p.dest?'岛上步行':key==='li'?'停航备选':key==='surf'?'集合点待定':'高德地图')}</span></div><h3 id="detail-title">${esc(p.name)}</h3><p class="meta">${esc(p.meta)}</p><p class="description">${esc(p.detail)}</p>${foodPhoto(key)}<div class="quick">${link(place(p,true),'高德看地点','place')}${link(travel(target,true,walkStops.has(key)),goLabel,'go','primary')}${link(place(p,false),'网页地图','web','web')}${p.dp?link(dpUrl(p),'大众点评','dp'):''}</div><p class="hint">${target.loc?'手机可尝试打开高德 App；没唤起就用网页地图。':'打开高德后选择匹配结果，再点「到这去」。'}</p>`;
 }
 const camera={scale:1,x:0,y:0,suppressUntil:0};
 const maxScale=4;
