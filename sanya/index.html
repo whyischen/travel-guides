@@ -11,8 +11,8 @@
 .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 13px}.tab{--c:var(--teal);display:block;position:relative;background:var(--chip);border:1px solid transparent;border-radius:12px;padding:8px 8px 7px 23px;text-align:left;cursor:pointer;line-height:1.35;min-height:52px}.tab::before{content:"";position:absolute;top:14px;left:10px;width:7px;height:7px;background:var(--c);border-radius:50%}.tab:hover{background:#f8faf9}.tab[aria-pressed=true]{background:#fff;border-color:var(--ink);box-shadow:inset 0 0 0 .5px var(--ink)}.tab-date{display:block;font-size:13px;font-weight:750;font-variant-numeric:tabular-nums}.tab-name{display:block;color:var(--muted);font-size:12px;margin-top:2px;white-space:nowrap}
 .map-toolbar{display:flex;align-items:center;gap:7px 14px;justify-content:space-between;flex-wrap:wrap;margin:0 0 9px}.seg,.layers{display:flex;align-items:center;gap:4px}.seg{background:var(--chip);padding:3px;border-radius:999px}.seg button,.layers button{border:0;border-radius:999px;cursor:pointer;font-size:13px;white-space:nowrap;min-height:40px}.seg button{background:none;padding:0 13px;font-weight:650;color:var(--muted)}.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:var(--shadow)}.layers button{background:var(--chip);padding:0 9px;display:inline-flex;align-items:center;gap:4px}.layers button[aria-pressed=false]{background:white;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted);text-decoration:line-through}.layers button:disabled{opacity:.45;cursor:default}.layer-dot{width:7px;height:7px;background:#8b5d39;border-radius:50%}.layer-dot.sight{background:var(--teal)}.layer-dot.stay{border-radius:2px;background:#4c5e73}
 /* Clip the map artwork without creating scroll containers that trap touch panning. */
-.map-shell{min-width:0}.map-frame{position:relative;isolation:isolate;overflow:clip;height:clamp(360px,58vh,550px);border-radius:17px;border:1px solid #d2e0d9;background:var(--sea)}.map{position:absolute;inset:0;overflow:clip;touch-action:pan-y;user-select:none;cursor:grab}.map.touch-pan{touch-action:none}.map.dragging{cursor:grabbing}.map:focus-visible{outline-offset:-3px}.map-world,.base{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0}.base{pointer-events:none}.geo-label{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));color:#56776b;font-size:12px;letter-spacing:.095em;font-weight:750;pointer-events:none;white-space:nowrap}.map-caption{position:absolute;left:10px;top:9px;background:#fffffff2;color:var(--muted);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:650;z-index:3;pointer-events:none;max-width:calc(100% - 72px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.zoom{position:absolute;right:9px;top:9px;display:flex;flex-direction:column;gap:6px;z-index:3}.zoom button{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid #d4e1da;background:#fff;box-shadow:var(--shadow);border-radius:50%;cursor:pointer;font-size:20px;line-height:1}.zoom button:last-child{font-size:11px;font-weight:700}.zoom button:disabled{opacity:.55;cursor:default}.map-tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px 9px}.map-pan{display:none;border:1px solid #d4e1da;border-radius:999px;background:#fff;color:var(--ink);padding:6px 11px;min-height:38px;cursor:pointer}.map-pan[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}.touch-hint{display:none}@media(any-pointer:coarse){.map-pan{display:inline-block}.desktop-hint{display:none}.touch-hint{display:inline}}.map-foot{display:flex;gap:5px 12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:7px 2px 8px;color:var(--muted);font-size:11px}.key{display:flex;flex-wrap:wrap;gap:5px 11px}.key b{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.key i{width:12px;height:3px;border-radius:2px;background:var(--c)}
-.pin{--c:var(--teal);position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));width:44px;height:44px;border:0;background:transparent;display:grid;place-items:center;padding:0;cursor:pointer;border-radius:50%;z-index:1}.pin[aria-pressed=true],.pin:focus-visible{z-index:2}.pin.context:not([aria-pressed=true]){opacity:.65}.pin .dot{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px #143b355a;background:var(--c);color:#fff;font-size:11px;font-weight:800;line-height:1;pointer-events:none}.pin:hover .dot,.pin[aria-pressed=true] .dot{box-shadow:0 0 0 2px var(--c),0 2px 7px #143b3560}.pin-label{position:absolute;top:100%;left:50%;transform:translate(-50%,-9px);white-space:nowrap;font-weight:750;font-size:11px;color:#263a32;background:#fffffff0;padding:0 5px;border:1px solid #d8e4dc;border-radius:5px;pointer-events:none}.pin[data-side=up] .pin-label{top:auto;bottom:100%;transform:translate(-50%,9px)}.pin[data-side=right] .pin-label{left:calc(100% - 3px);top:50%;transform:translate(0,-50%)}.pin[data-side=left] .pin-label{left:3px;top:50%;transform:translate(-100%,-50%)}
+.map-shell{min-width:0}.map-frame{position:relative;isolation:isolate;overflow:clip;height:clamp(360px,58vh,550px);border-radius:17px;border:1px solid #d2e0d9;background:var(--sea)}.map{position:absolute;inset:0;overflow:clip;touch-action:pan-y;user-select:none;cursor:grab}.map.touch-pan{touch-action:none}.map.dragging{cursor:grabbing}.map:focus-visible{outline-offset:-3px}.map-svg{display:block;width:100%;height:100%;overflow:hidden}.earth{fill:#f2f3e9}.water{fill:#dcecef}.roads,.railway,.waterway{fill:none;stroke-linecap:round;stroke-linejoin:round}.roads{stroke:#fff;stroke-width:1.4}.roads.major{stroke:#d9ccac;stroke-width:1.7}.railway{stroke:#a5a89c;stroke-width:1.1;stroke-dasharray:3 2}.waterway{stroke:#c4e1e8;stroke-width:1.7}.map-line{fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.geo-label{fill:#55766c;font-size:11px;font-weight:700;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:2.5;pointer-events:none}.map-scale{position:relative;display:flex;justify-content:flex-end;margin:-24px 12px 2px;pointer-events:none;height:22px;color:#38564b;font-size:10px}.map-scale span{display:block;height:17px;border-bottom:2px solid;border-inline:1px solid;text-align:center;background:#ffffffd9;white-space:nowrap}.map-credit a{color:inherit;text-underline-offset:2px}.map-caption{position:absolute;left:10px;top:9px;background:#fffffff2;color:var(--muted);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:650;z-index:3;pointer-events:none;max-width:calc(100% - 72px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.zoom{position:absolute;right:9px;top:9px;display:flex;flex-direction:column;gap:6px;z-index:3}.zoom button{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid #d4e1da;background:#fff;box-shadow:var(--shadow);border-radius:50%;cursor:pointer;font-size:20px;line-height:1}.zoom button:last-child{font-size:11px;font-weight:700}.zoom button:disabled{opacity:.55;cursor:default}.map-tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px 9px}.map-pan{display:none;border:1px solid #d4e1da;border-radius:999px;background:#fff;color:var(--ink);padding:6px 11px;min-height:38px;cursor:pointer}.map-pan[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}.touch-hint{display:none}@media(any-pointer:coarse){.map-pan{display:inline-block}.desktop-hint{display:none}.touch-hint{display:inline}}.map-foot{display:flex;gap:5px 12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:7px 2px 8px;color:var(--muted);font-size:11px}.key{display:flex;flex-wrap:wrap;gap:5px 11px}.key b{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.key i{width:12px;height:3px;border-radius:2px;background:var(--c)}
+.pin{cursor:pointer;outline:none}.pin[hidden]{display:none}.pin .dot{fill:var(--c);stroke:#fff;stroke-width:2}.pin.approx .dot{stroke:#fff;stroke-dasharray:2 2}.pin:hover .dot,.pin:focus-visible .dot,.pin[aria-pressed=true] .dot{stroke:#172e25;stroke-width:2.5}.pin-label-hit{fill:transparent}.pin-symbol,.pin-label{pointer-events:none;font-size:10px;font-weight:800;dominant-baseline:central;text-anchor:middle}.pin-symbol{fill:#fff}.pin-label{fill:#20382c;stroke:#fff;stroke-width:3.5;paint-order:stroke;stroke-linejoin:round;font-size:11px}.pin[aria-pressed=true] .pin-label{fill:#086148}.pin.context .dot{opacity:.68}
 .detail{border-radius:15px;background:var(--panel);padding:13px 16px 14px;min-width:0;scroll-margin-block:10px}.detail-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.035em;color:var(--teal)}.tag{border-radius:999px;font-size:11px;font-weight:700;padding:1px 8px;background:#e4ede7;color:#255c4c;white-space:nowrap}.detail h3{font-size:18px;line-height:1.35;margin:4px 0 3px}.detail .meta{color:var(--muted);font-size:13px}.detail .description{font-size:14px;margin-top:4px}.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:43px;padding:5px 10px;border:1px solid #d1dfd6;border-radius:999px;text-decoration:none;font-size:12px;font-weight:720;background:#fff;color:#185243}.btn.primary{background:#186350;color:white;border-color:#186350}.btn:hover{background:#e8f2ec}.btn.primary:hover{background:#114b3d}.hint{color:var(--muted);font-size:11px;margin-top:6px}
 .schedule-head{display:flex;justify-content:space-between;align-items:baseline;gap:3px 10px;flex-wrap:wrap;margin:19px 0 7px}.schedule-head h2{font-size:20px}.schedule-head p{color:var(--muted);font-size:12px}.schedule{display:grid;gap:10px}.day-card{--c:var(--teal);border:1px solid var(--line);border-radius:15px;padding:13px 15px;min-width:0}.day-head{border-bottom:1px solid var(--line);padding-bottom:7px;margin-bottom:3px}.day-head .eyebrow{color:var(--c)}.day-head h3{font-size:17px;line-height:1.4}.day-head p{color:var(--muted);font-size:12px;margin-top:2px}.rows{list-style:none;margin:0;padding:0}.rows li{display:grid;grid-template-columns:4.7em minmax(0,1fr) 41px;gap:7px;align-items:start;padding:6px 0}.rows li+li{border-top:1px solid #edf0ed}.time{font-size:12px;font-weight:730;font-variant-numeric:tabular-nums;color:var(--c);padding-top:3px;overflow-wrap:anywhere}.stop-name{background:none;border:0;cursor:pointer;text-align:left;padding:0;font-weight:750;line-height:1.45;text-decoration:underline;text-decoration-color:#9fbbb0;text-underline-offset:3px}.stop-name:hover,.stop-name[aria-current=location]{color:var(--teal)}.row-copy{color:var(--muted);font-size:13px;margin-top:3px}.row-go{width:41px;height:41px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-decoration:none;color:var(--teal);font-size:17px}.row-go:hover{background:var(--chip)}.day-note{background:var(--panel);margin-top:6px;padding:7px 9px;border-radius:8px;font-size:12px}.day-alt{margin-top:7px;padding-top:6px;border-top:1px dashed var(--line);color:var(--muted);font-size:12px;line-height:1.75}.day-alt .alt-tag{font-size:11px;font-weight:700;margin-right:7px;opacity:.75}.day-alt .stop-name{font-size:12px;font-weight:650;color:var(--muted);text-decoration-color:#c9d4cd}.day-note a,.notes a{font-weight:700;color:var(--teal);text-underline-offset:3px}
 .food-pick{margin:7px 0 2px}.food-pick a{display:inline-block;max-width:min(100%,175px);vertical-align:top}.food-pick img{display:block;width:100%;height:auto;border-radius:9px}.food-pick figcaption{color:var(--muted);font-size:11px;line-height:1.4;margin-top:3px}
@@ -37,11 +37,12 @@
 <section class="explorer" id="explorer" aria-label="路线地图和选中地点">
  <div class="map-shell">
   <div class="map-frame">
-   <div class="map" id="map" tabindex="0" role="region" aria-label="交互路线示意图" aria-describedby="map-help"></div>
+   <div class="map" id="map" tabindex="0" role="region" aria-label="三亚交互路线图" aria-describedby="map-help"></div>
    <h2 id="map-title" class="map-caption">三亚路线总览</h2>
    <div class="zoom" role="group" aria-label="地图缩放"><button type="button" data-zoom="in" aria-label="放大地图">+</button><button type="button" data-zoom="out" aria-label="缩小地图">−</button><button type="button" data-zoom="reset" aria-label="查看整段路线">全览</button></div>
   </div>
-  <div class="map-foot"><div class="key" id="key"></div><div class="map-tools"><span id="map-help">路线示意图 · <span class="desktop-hint">拖动平移，滚轮或双击缩放</span><span class="touch-hint">双指缩放，单指滑动页面</span></span><button type="button" class="map-pan" id="map-pan" aria-controls="map" aria-pressed="false">拖动地图</button></div></div>
+  <div class="map-scale" aria-hidden="true"><span></span></div>
+  <div class="map-foot"><div class="key" id="key"></div><span class="map-credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap 贡献者</a> · <a href="https://protomaps.com/" target="_blank" rel="noopener">Protomaps</a></span><div class="map-tools"><span id="map-help">虚线为路线示意 · <span class="desktop-hint">拖动平移，滚轮或双击缩放</span><span class="touch-hint">双指缩放，单指滑动页面</span></span><button type="button" class="map-pan" id="map-pan" aria-controls="map" aria-pressed="false">拖动地图</button></div></div>
  </div>
  <section id="detail" class="detail" aria-labelledby="detail-title" aria-live="polite" tabindex="-1"></section>
 </section>
@@ -54,6 +55,7 @@
 <section><h3>菠萝蜜现场寄，返程不带着走</h3><p>20 日下午在港华市场（商品街一巷 16 号）水果街买菠萝蜜寄上海，就在六巷姐糖水旁边。21 日高铁到美兰站，按票面航站楼办值机、托运和安检，有时间再逛机场。</p></section>
 </div>
 <details class="sources"><summary>行前复核与资料入口</summary><ul>
+<li>底图来自 <a href="https://source.coop/protomaps/openstreetmap" target="_blank" rel="noopener">Protomaps Basemap</a>，含 OpenStreetMap（ODbL）和 Natural Earth 数据。实线道路走向使用 <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">OSRM</a> 预先计算，虚线为接驳示意。现场导航请打开高德。</li>
 <li><a href="https://www.xiaohongshu.com/s/dot?dot_share_id=6b1f88b12af5000000000000" target="_blank" rel="noopener">小红书点点 · 三亚行程最终版</a>｜餐饮推荐与配图来源。</li>
 <li><a href="https://detail.damai.cn/item.htm?id=1065510412698" target="_blank" rel="noopener">大麦 · 周杰伦三亚场</a>｜场次、入场与临时通知以票务和主办方为准。</li>
 <li><a href="https://www.visitsanya.com/zh/destination/%E5%A4%A7%E4%B8%9C%E6%B5%B7" target="_blank" rel="noopener">三亚旅发局 · 大东海</a> / <a href="https://www.visitsanya.com/zh/destination/%E5%8D%97%E5%B1%B1%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8%E5%8C%BA" target="_blank" rel="noopener">南山文化旅游区</a> / <a href="https://coach.wuzhizhou.com/ticket/" target="_blank" rel="noopener">蜈支洲岛票务</a>｜当天泳区、停航和预约以现场通知为准。</li>
@@ -65,6 +67,7 @@
 <p class="footer">2026 年 12 月 · 三亚 → 海口美兰 → 上海</p>
 <noscript><section class="panel day-card"><h2>行程速览</h2><p>12/18：君亭酒店（三亚大东海店）寄行李 → 三胜乾老牌文昌鸡（商品街二巷 16 号，午市到 14:00）→ 大东海海水浴场 → 14:45 红海巷玉姐抱罗粉或梅姐小吃 → 椰几清补凉或李姐炒冰（二选一） → 16:00 左右出发，19:00 白鹭体育场周杰伦演唱会。</p><p>12/19：08:00 出发，途中博后村麦锦记后安粉 → 09:15 蜈支洲岛大陆游客码头 → 上岛 → 13:00 左右去排离岛船 → 下船后打车去 CDF 三亚国际免税城（海棠北路 118 号，15:30–17:00 计划逛店）→ 18:30–19:30 回大东海吃糟粕醋火锅。停航则上午去槟榔谷，下午仍去 CDF。</p><p>12/20：08:00 正合中西茶店（河西路 219 号，可换阿三靓汤）→ 08:45 出发去南山文化旅游区 → 园内或回市区吃简餐 → 港华市场（商品街一巷 16 号）买菠萝蜜寄上海 → 六巷姐糖水（可选）→ 16:30 鹿回头入口 → 19:00–19:30 87号渔船海鲜大排档（椰梦长廊店）。备选见页面下方清单。</p><p>12/21：三亚站 → 美兰站，建议 C7308 07:40–08:59 → 海口美兰机场，CZ6685 12:15 飞上海。启用 JavaScript 可用示意地图和高德按钮。</p></section></noscript>
 </main>
+<script src="./map-data.js"></script>
 <script>
 'use strict';
 const pois={
@@ -117,13 +120,30 @@ const days={
  rows:[['06:35 左右','hotel','搭推荐车次的话，这个时段退房后打车。坐备选早车则再提前约半小时。'],['07:40','rail','推荐 C7308：07:40 三亚 → 08:59 美兰。备选 C7342：07:10 → 08:39。'],['08:59','meilan','到美兰站后按指引步行去航站楼。'],['12:15','airport','CZ6685 海口飞上海。先走值机、托运和安检流程，有余量再逛机场。']],
  note:'建议车次不是已订车票。<a href="https://www.12306.cn/index/" target="_blank" rel="noopener">去 12306 复核车次和余票 ↗</a>'}
 };
-const layouts={
- all:{pins:{hotel:[55,68,'right'],concert:[54,24,'right'],pier:[76,36,'up'],island:[89,50,'up'],cdf:[79,20,'up'],temple:[16,39,'up'],market:[43,54,'up'],sunset:[42,76,'left']},lines:{18:['hotel','concert'],19:['hotel','pier','island','pier','cdf'],20:['temple','market','sunset']}},
- 18:{pins:{hotel:[45,56,'left'],wenchang:[34,40,'up'],beach:[67,72,'right'],yujie:[61,48,'right'],yeji:[56,67,'left'],concert:[59,24,'right']},lines:{18:['hotel','wenchang','beach','yujie','yeji','hotel','concert']}},
- 19:{pins:{hotel:[25,71,'left'],houan:[45,53,'up'],pier:[63,37,'up'],island:[85,43,'up'],cdf:[65,16,'right'],hotpot:[41,78,'right']},lines:{19:['hotel','houan','pier','island','pier','cdf','hotpot']}},
- 20:{pins:{hotel:[73,61,'right'],zhenghe:[39,52,'down'],temple:[14,34,'up'],boaty:[26,29,'up'],market:[64,44,'up'],sweet:[72,33,'right'],sunset:[60,72,'left']},lines:{20:['hotel','zhenghe','temple','market','sweet','sunset','boaty']}},
- 21:{pins:{hotel:[15,69,'up'],rail:[35,57,'up'],meilan:[62,40,'up'],airport:[83,31,'up']},lines:{21:['hotel','rail','meilan','airport']}},
- walk:{pins:{hotel:[34,38,'up'],hotpot:[66,52,'right'],beach:[71,72,'up']},lines:{18:['hotel','beach','hotel'],19:['hotel','hotpot']}}
+// WGS84 map positions. Approximate shop positions use their street or building.
+const mapPlaces={
+ hotel:[109.51690,18.22537,'right'],wenchang:[109.51182,18.24725,'left',true],
+ beach:[109.511590,18.220618,'left'],concert:[109.51387,18.31220,'up',true],
+ houan:[109.61506,18.24651,'down',true],pier:[109.723318,18.276104,'down'],
+ island:[109.75610,18.31264,'right',true],cdf:[109.746761,18.373460,'right'],
+ hotpot:[109.524835,18.223736,'right',true],temple:[109.20548,18.30560,'right',true],
+ market:[109.5120,18.24665,'right',true],sweet:[109.51305,18.24245,'right',true],
+ boaty:[109.48313,18.26925,'up',true],zhenghe:[109.50395,18.25155,'left',true],
+ yujie:[109.51810,18.22510,'up',true],yeji:[109.51875,18.22441,'down',true],
+ sunset:[109.50211,18.22247,'left',true],rail:[109.4891,18.2982,'up',true],
+ meilan:[110.45780,19.94440,'up',true],airport:[110.459284,19.944255,'right']
+};
+const mapRoutes={
+ 18:['hotel','wenchang','beach','yujie','yeji','hotel','concert'],
+ 19:['hotel','houan','pier','island','pier','cdf','hotpot'],
+ 20:['hotel','zhenghe','temple','market','sweet','sunset','boaty'],
+ 21:['hotel','rail','meilan','airport']
+};
+const walkRoutes={18:['hotel','beach','yujie','yeji','hotel'],19:['hotel','hotpot']};
+const mapLabels={
+ city:[['三亚湾',109.385,18.241],['崖州湾',109.205,18.272],['海棠湾',109.767,18.335],['亚龙湾',109.671,18.216],['三亚市区',109.493,18.263]],
+ walk:[['大东海',109.5165,18.215],['榆亚路',109.5232,18.228],['鹿岭路',109.508,18.221],['三亚河',109.507,18.236],['大东海广场',109.522,18.223]],
+ regional:[['海南岛',109.456,19.321],['海口',110.351,20.013],['三亚',109.45,18.21],['万宁',110.379,18.80]]
 };
 const kinds={hotel:'stay',wenchang:'food',beach:'sight',concert:'sight',island:'sight',cdf:'sight',hotpot:'food',houan:'food',yujie:'food',meijie:'food',laoyan:'food',sweet:'food',boaty:'food',boatyYalong:'food',bbq:'food',asan:'food',yeji:'food',lijie:'food',zhenghe:'food',haoshu:'food',night:'food',yanjiang:'food',diadia:'food',li:'sight',temple:'sight',market:'sight',sunset:'sight'};
 const $=s=>document.querySelector(s);
@@ -181,8 +201,8 @@ function init(){
    }
  });
  $('#map').addEventListener('click',e=>{
-   const b=e.target.closest('[data-pin]');if(!b||performance.now()<camera.suppressUntil)return;
-   showStop(b.dataset.pin);revealDetail(false);
+   const pin=e.target.closest('[data-pin]');
+   if(pin&&performance.now()>=camera.suppressUntil){showStop(pin.dataset.pin);revealDetail(false);}
  });
  document.querySelector('main').addEventListener('click',e=>{
    const b=e.target.closest('[data-jump]');if(!b)return;
@@ -216,132 +236,199 @@ function updateView(){
  $('#map-title').textContent=mapMode==='walk'?'大东海步行 · 酒店周边':activeDay==='all'?'三亚路线总览':days[activeDay].title;
  renderMap();showStop(null);
 }
+function mercatorY(latitude){
+ return Math.asinh(Math.tan(latitude*Math.PI/180))*180/Math.PI;
+}
+function mapPoint(lon,lat){
+ const [west,north,east]=mapLayer.bounds,scale=1000/(east-west);
+ return [(lon-west)*scale,(mercatorY(north)-mercatorY(lat))*scale];
+}
+let mapLayer,mapPins,routePins;
 function renderMap(){
- const id=mapMode==='walk'?'walk':activeDay, ret=id==='21',walk=id==='walk';
- const {pins,lines}=layouts[id];
- const xy=k=>[pins[k][0]*680/100,pins[k][1]*397/100];
- const coastByView={
-   all:'M0 0H680V127C642 121 606 116 565 135C516 155 536 176 492 193C451 211 441 219 420 244C390 267 388 304 344 314C320 319 313 295 296 304C279 318 257 315 240 295C213 265 177 271 153 253C104 230 63 262 0 277Z',
-   18:'M0 0H680V225C606 219 589 246 555 270S510 299 445 304C373 302 352 332 290 326C190 303 161 260 89 277L0 286Z',
-   19:'M0 0H469C519 50 518 101 465 127C443 145 479 174 475 205S503 239 506 247C497 258 447 258 405 282S381 348 290 345C192 342 150 325 0 345Z',
-   20:'M0 0H680V155C606 176 610 208 568 231C538 248 500 239 471 274C442 303 418 307 393 303C372 300 359 270 329 274C296 281 281 281 246 263C193 246 129 219 0 243Z',
-   21:'M0 0H552C582 16 563 41 612 55S658 68 680 98V397H0Z',
-   walk:'M0 0H680V254C640 245 578 260 549 273C514 289 503 314 442 322C336 319 325 353 249 345C190 336 94 340 0 319Z'
- };
- const island=id==='19'?'M550 165c13-21 43-29 65-14 17 13 13 30-7 40-18 8-52 9-64-2z':id==='all'?'M575 200c10-20 42-29 64-14 16 12 12 30-9 37-18 6-50 4-59-9z':'';
- const legendDays=Object.keys(lines).filter(d=>!walk||activeDay==='all'||activeDay===d);
- const point=(a,b,d)=>{
-   const [x1,y1]=xy(a),[x2,y2]=xy(b);
-   const bend=ret?0:(a==='pier'||b==='pier')?12:8;
-   const path=`M${x1} ${y1}Q${(x1+x2)/2+bend} ${(y1+y2)/2-bend} ${x2} ${y2}`;
-   const ferry=id!=='walk'&&(a==='island'||b==='island');
-   return `<path d="${path}" stroke="#fff" stroke-width="6"/><path d="${path}" stroke="${days[d].color}" stroke-width="2.5" ${ret||walk||ferry?'stroke-dasharray="6 4"':''}/>`;
- };
- const lineSvg=legendDays.map(d=>{
-   const visited=new Set();return lines[d].slice(1).map((b,i)=>{const a=lines[d][i],k=[a,b].sort().join('|');if(visited.has(k))return '';visited.add(k);return point(a,b,d);}).join('');
+ camera.suppressUntil=0;
+ const walk=mapMode==='walk',overview=activeDay==='all';
+ const layerKey=walk?'walk':activeDay==='21'?'regional':'city';
+ mapLayer=basemaps[layerKey];
+ const routes=walk?walkRoutes:mapRoutes;
+ const legend=overview?(walk?['18','19']:['18','19','20']):[activeDay];
+ const points=Object.fromEntries(Object.entries(mapPlaces).map(([key,[lon,lat]])=>[key,mapPoint(lon,lat)]));
+ mapPins=new Set(legend.flatMap(day=>routes[day]));
+ const overviewPins=['hotel','concert','pier','island','cdf','temple','market','sunset'];
+ if(overview&&!walk)mapPins=new Set(overviewPins);
+ routePins=[...mapPins];
+ const shape=(key,style,attrs='')=>mapLayer.layers[key]
+   ? `<path class="${style}" d="${mapLayer.layers[key]}" ${attrs}/>`:'';
+ const paths=legend.map(day=>{
+   const route=routes[day];
+   const used=new Set();
+   return route.slice(1).map((to,i)=>{
+     const from=route[i],edge=[from,to].sort().join('/');
+     if(used.has(edge))return '';
+     used.add(edge);
+     const road=streetRoutes[edge];
+     const coordinates=road?road.map(([lon,lat])=>mapPoint(lon,lat)):[points[from],points[to]];
+     const routePath='M'+coordinates.map(([x,y])=>`${x.toFixed(1)},${y.toFixed(1)}`).join(' ');
+     return `<path class="map-line" d="${routePath}" stroke="#fff" stroke-width="4.5" vector-effect="non-scaling-stroke"/><path class="map-line" d="${routePath}" stroke="${days[day].color}" stroke-width="2.2" ${road?'':'stroke-dasharray="5 4"'} vector-effect="non-scaling-stroke"/>`;
+   }).join('');
  }).join('');
- const labelViews={all:[[11,25,'崖州'],[79,21,'海棠湾'],[66,89,'南 海']],18:[[16,27,'吉阳区'],[78,88,'大东海']],19:[[53,19,'海棠湾'],[78,86,'南 海']],20:[[14,21,'崖州'],[74,29,'三亚市区'],[71,89,'南 海']],21:[[10,58,'三亚'],[76,54,'海口 · 美兰'],[42,36,'海南环岛高铁']],walk:[[24,28,'大东海街区'],[73,91,'大东海湾']]};
- const labels=labelViews[id].map(([x,y,l])=>`<span class="geo-label" aria-hidden="true" style="--x:${x}%;--y:${y}%">${l}</span>`).join('');
- $('#map').innerHTML=`<div class="map-world" id="map-world"><svg class="base" viewBox="0 0 680 397" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="chart-grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#80a499" opacity=".21"/></pattern></defs><rect width="680" height="397" fill="#dcecef"/><path d="${coastByView[id]}" fill="#f4f5eb" stroke="#a8c9c1" stroke-width="2"/><path d="${island}" fill="#f4f5eb" stroke="#a8c9c1" stroke-width="2"/><rect width="680" height="397" fill="url(#chart-grid)"/>${walk?'<path d="M0 144Q102 125 223 153T475 178T680 164M195 30Q233 125 308 198T593 285M66 235Q180 218 326 245T680 224" fill="none" stroke="#dfdecf" stroke-width="3"/>':''}<g stroke-linecap="round" fill="none">${lineSvg}</g></svg>${labels}`+
- Object.entries(pins).map(([k,[x,y,side]])=>{
-   const d=legendDays.find(n=>lines[n].includes(k)),p=pois[k];
-   const dot=k==='hotel'?'住':kinds[k]==='food'?'餐':k==='rail'||k==='meilan'?'站':k==='airport'?'飞':k==='pier'?'船':'●';
-   return `<button type="button" data-pin="${k}" data-side="${side}" class="pin${walk&&!d?' context':''}" aria-label="${esc(p.name)}" aria-pressed="false" style="--c:${k==='hotel'?'#4c5e73':days[d]?.color||'#52695f'};--x:${x}%;--y:${y}%"><span class="dot" aria-hidden="true">${dot}</span><span class="pin-label" aria-hidden="true">${esc(p.short)}</span></button>`;
- }).join('')+'</div>';
- $('#key').innerHTML=legendDays.map(d=>`<b style="--c:${days[d].color}"><i></i>${days[d].date}</b>`).join('')+(id==='all'?'<span>返程点「12/21」查看</span>':walk?'<span>酒店周边 · 虚线为步行顺序</span>':'');
- document.querySelectorAll('[data-layer]').forEach(b=>{b.disabled=!Object.keys(pins).some(key=>kinds[key]===b.dataset.layer);b.title=b.disabled?'当前地图没有这类地点':'';});
- applyFilters();fitRoute();
+ const labels=mapLabels[layerKey].map(([name,lon,lat])=>{
+   const [x,y]=mapPoint(lon,lat);
+   return `<g class="map-scaled" data-x="${x}" data-y="${y}"><text class="geo-label">${name}</text></g>`;
+ }).join('');
+ const pins=[...mapPins].map(key=>{
+   const [x,y]=points[key],p=pois[key],[,,side,approx]=mapPlaces[key];
+   const day=legend.find(n=>routes[n].includes(key));
+   const color=key==='hotel'?'#4c5e73':days[day]?.color||'#52695f';
+   const symbol=key==='hotel'?'住':kinds[key]==='food'?'餐':key==='airport'?'飞':key==='pier'?'船':key==='rail'||key==='meilan'?'站':'●';
+   return `<g class="map-scaled pin${approx?' approx':''}" data-x="${x}" data-y="${y}" data-pin="${key}" data-side="${side}" role="button" tabindex="0" aria-label="${esc(p.name+(approx?'（大致位置）':''))}" aria-pressed="false" style="--c:${color}"><rect class="pin-label-hit"/><circle r="15" fill="transparent"/><circle class="dot" r="8.5"/><text class="pin-symbol">${symbol}</text><text class="pin-label">${esc(p.short)}</text></g>`;
+ }).join('');
+ $('#map').innerHTML=`<svg class="map-svg" xmlns="http://www.w3.org/2000/svg"><g aria-hidden="true">${shape('earth','earth','fill-rule="evenodd"')}${shape('water','water','fill-rule="evenodd"')}${shape('river','waterway','vector-effect="non-scaling-stroke"')}${shape('street','roads','vector-effect="non-scaling-stroke"')}${shape('major','roads major','vector-effect="non-scaling-stroke"')}${shape('rail','railway','vector-effect="non-scaling-stroke"')}${paths}${labels}</g><g>${pins}</g></svg>`;
+ $('#key').innerHTML=legend.map(day=>`<b style="--c:${days[day].color}"><i></i>${days[day].date}</b>`).join('')+'<span>虚线圈为大致位置</span>';
+ document.querySelectorAll('[data-layer]').forEach(button=>{
+   button.disabled=![...mapPins].some(key=>kinds[key]===button.dataset.layer);
+   button.title=button.disabled?'当前地图没有这类地点':'';
+ });
+ applyFilters();
+ fitRoute();
 }
 function applyFilters(){
- document.querySelectorAll('#map [data-pin]').forEach(b=>{const k=kinds[b.dataset.pin];b.hidden=!!k&&!visible[k];});
- if(activePin&&$(`#map [data-pin="${activePin}"]`)?.hidden)showStop(null);
+ document.querySelectorAll('#map [data-pin]').forEach(b=>{const k=kinds[b.dataset.pin];b.toggleAttribute('hidden',!!k&&!visible[k]);});
+ if(activePin&&$(`#map [data-pin="${activePin}"]`)?.hasAttribute('hidden'))showStop(null);
 }
 function showStop(key){
  const p=pois[key];activePin=p?key:null;
  $('#map').querySelectorAll('[data-pin]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pin===activePin)));
  document.querySelectorAll('[data-jump]').forEach(b=>b.dataset.jump===activePin?b.setAttribute('aria-current','location'):b.removeAttribute('aria-current'));
+ const svg=$('#map svg');
+ if(svg)layoutPinLabels(svg);
  if(!p){
    const title=mapMode==='walk'?'大东海步行':activeDay==='all'?'12/18–21 · 行程总览':days[activeDay].title;
    const desc=mapMode==='walk'?'从君亭酒店步行去海水浴场，以及 19 日晚餐糟粕醋的地点。点站点看详情，实际步行路线请打开高德。':activeDay==='all'?'12/18 大东海＋演唱会，12/19 蜈支洲岛＋海棠湾免税城，12/20 南山＋水果市场＋鹿回头。三晚都住君亭酒店；12/21 从海口美兰飞上海。':days[activeDay].tag;
-   $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">路线速览</span></div><h3 id="detail-title">${esc(title)}</h3><p class="description">${esc(desc)}</p><p class="hint">点地图上的站点，查看详情和高德导航。</p>`;
+   $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">路线速览</span></div><h3 id="detail-title">${esc(title)}</h3><p class="description">${esc(desc)}</p><p class="hint">点地图上的站点，查看详情和高德导航。虚线圈标的是所在街巷或建筑。</p>`;
    return;
  }
  const target=pois[p.dest||key];
+ const approximate=mapPlaces[key]?.[3];
  const goLabel=p.dest?'导航到大陆码头':target.loc?'去这里':'打开高德选点导航';
  const link=(url,text,kind,extra='')=>`<a class="btn ${extra}" data-amap="${kind}" href="${esc(url)}" target="_blank" rel="noopener">${text} ↗</a>`;
- $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">地点详情</span><span class="tag">${p.tag||(key==='hotel'?'三晚住宿':p.dest?'岛上步行':key==='li'?'停航备选':'高德地图')}</span></div><h3 id="detail-title">${esc(p.name)}</h3><p class="meta">${esc(p.meta)}</p><p class="description">${esc(p.detail)}</p>${foodPhoto(key)}<div class="quick">${link(place(p,true),'高德看地点','place')}${link(travel(target,true,walkStops.has(key)),goLabel,'go','primary')}${link(place(p,false),'网页地图','web','web')}</div><p class="hint">${target.loc?'手机可尝试打开高德 App；没唤起就用网页地图。':'打开高德后选择匹配结果，再点「到这去」。'}</p>`;
+ $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">地点详情</span><span class="tag">${p.tag||(key==='hotel'?'三晚住宿':p.dest?'岛上步行':key==='li'?'停航备选':'高德地图')}</span></div><h3 id="detail-title">${esc(p.name)}</h3><p class="meta">${esc(p.meta)}${approximate?' · 图上为大致位置':''}</p><p class="description">${esc(p.detail)}</p>${foodPhoto(key)}<div class="quick">${link(place(p,true),'高德看地点','place')}${link(travel(target,true,walkStops.has(key)),goLabel,'go','primary')}${link(place(p,false),'网页地图','web','web')}</div><p class="hint">${target.loc?'手机可尝试打开高德 App；没唤起就用网页地图。':'打开高德后选择匹配结果，再点「到这去」。'}</p>`;
 }
-const camera={scale:1,x:0,y:0,width:0,height:0,fitted:true,suppressUntil:0};
-const maxScale=4;
+const camera={x:0,y:0,unit:1,width:0,height:0,fitted:true,suppressUntil:0};
 const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
-function setCamera(scale,x,y,fitted=false){
- const map=$('#map'),world=$('#map-world');if(!world)return;
- camera.fitted=fitted;
- camera.width=map.clientWidth;
- camera.height=map.clientHeight;
- camera.scale=clamp(scale,1,maxScale);
- camera.x=clamp(x,map.clientWidth*(1-camera.scale),0);
- camera.y=clamp(y,map.clientHeight*(1-camera.scale),0);
- world.style.transform=`translate(${camera.x}px, ${camera.y}px) scale(${camera.scale})`;
- world.style.setProperty('--pin-scale',1/camera.scale);
- map.dataset.scale=String(camera.scale);
- $('[data-zoom=in]').disabled=camera.scale>=maxScale;
- $('[data-zoom=out]').disabled=camera.scale<=1;
+const closestScale=(meters)=>[25,50,100,250,500,1000,2000,5000,10000,25000,50000,100000,200000].find(n=>n>=meters)||200000;
+function setCamera(x,y,unit,fitted=false){
+ const map=$('#map'),svg=map.querySelector('svg');
+ const width=map.clientWidth,height=map.clientHeight;
+ if(!svg||!width||!height)return;
+ unit=clamp(unit,minUnit(),maxUnit());
+ const spanX=width*unit,spanY=height*unit;
+ x=clamp(x,Math.min(-spanX*.18,(1000-spanX)/2),Math.max(1000-spanX*.82,(1000-spanX)/2));
+ y=clamp(y,Math.min(-spanY*.18,(mapLayer.height-spanY)/2),Math.max(mapLayer.height-spanY*.82,(mapLayer.height-spanY)/2));
+ Object.assign(camera,{x,y,unit,width,height,fitted});
+ svg.setAttribute('viewBox',`${x} ${y} ${spanX} ${spanY}`);
+ for(const node of svg.querySelectorAll('.map-scaled')){
+   node.setAttribute('transform',`translate(${node.dataset.x} ${node.dataset.y}) scale(${unit})`);
+ }
+ layoutPinLabels(svg);
+ const meters=closestScale(55*unit*mapLayer.metersPerUnit);
+ const bar=$('.map-scale span');
+ bar.style.width=`${Math.round(meters/(unit*mapLayer.metersPerUnit))}px`;
+ bar.textContent=meters>=1000?`${meters/1000} 公里`:`${meters} 米`;
+ $('[data-zoom=in]').disabled=unit<=minUnit();
+ $('[data-zoom=out]').disabled=unit>=maxUnit();
+}
+function layoutPinLabels(svg){
+ const pins=[...svg.querySelectorAll('[data-pin]:not([hidden])')].sort((a,b)=>
+   Number(b.dataset.pin===activePin)-Number(a.dataset.pin===activePin)||
+   Number(kinds[a.dataset.pin]==='food')-Number(kinds[b.dataset.pin]==='food'));
+ const placed=[];
+ for(const pin of pins){
+   const label=pin.querySelector('.pin-label'),px=(Number(pin.dataset.x)-camera.x)/camera.unit,py=(Number(pin.dataset.y)-camera.y)/camera.unit;
+   const width=Math.max(27,label.textContent.length*10.7);
+   const order=[pin.dataset.side,'down','up','right','left'];
+   const choices={
+     right:{x:14,y:0,anchor:'start',left:px+14,top:py-7},
+     left:{x:-14,y:0,anchor:'end',left:px-14-width,top:py-7},
+     up:{x:0,y:-16,anchor:'middle',left:px-width/2,top:py-23},
+     down:{x:0,y:16,anchor:'middle',left:px-width/2,top:py+9}
+   };
+   const position=order.map(side=>choices[side]).find(r=>
+     r.left>2&&r.left+width<camera.width-2&&r.top>2&&r.top+14<camera.height-2&&
+     !placed.some(p=>r.left<p.right+3&&r.left+width>p.left-3&&r.top<p.bottom+2&&r.top+14>p.top-2)&&
+     !pins.some(other=>other!==pin&&Math.abs((Number(other.dataset.x)-camera.x)/camera.unit-(r.left+width/2))<width/2+8&&Math.abs((Number(other.dataset.y)-camera.y)/camera.unit-(r.top+7))<14));
+   const hit=pin.querySelector('.pin-label-hit');
+   label.style.display=hit.style.display=position?'':'none';
+   if(!position)continue;
+   hit.setAttribute('x',position.left-px-2);hit.setAttribute('y',position.top-py-2);
+   hit.setAttribute('width',width+4);hit.setAttribute('height',18);
+   label.setAttribute('x',position.x);label.setAttribute('y',position.y);label.style.textAnchor=position.anchor;
+   placed.push({left:position.left,right:position.left+width,top:position.top,bottom:position.top+14});
+ }
+}
+function minUnit(){return (mapMode==='walk'?3:8)/mapLayer.metersPerUnit;}
+function maxUnit(){
+ const map=$('#map');
+ return 1.45*Math.max(1000/Math.max(map.clientWidth,1),mapLayer.height/Math.max(map.clientHeight,1));
 }
 function fitRoute(){
- const map=$('#map'),layout=layouts[mapMode==='walk'?'walk':activeDay];
- const keys=Object.entries(layout.lines)
-   .filter(([day])=>mapMode!=='walk'||activeDay==='all'||day===activeDay)
-   .flatMap(([,route])=>route);
- const points=[...new Set(keys)].filter(key=>!map.querySelector('[data-pin="'+key+'"]')?.hidden).map(key=>layout.pins[key]);
- const width=map.clientWidth,height=map.clientHeight;
- if(!points.length||!width||!height){setCamera(1,0,0,true);return;}
- const xs=points.map(([x])=>x/100*width),ys=points.map(([,y])=>y/100*height);
- const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
- const padX=Math.min(80,width*.23),padY=Math.min(68,height*.22);
- const scale=clamp(Math.min((width-2*padX)/Math.max(right-left,1),(height-2*padY)/Math.max(bottom-top,1)),1,2);
- setCamera(scale,(width-(left+right)*scale)/2,(height-(top+bottom)*scale)/2,true);
+ const map=$('#map'),width=map.clientWidth,height=map.clientHeight;
+ if(!width||!height)return;
+ const route=routePins.filter(key=>!map.querySelector(`[data-pin="${key}"]`)?.hasAttribute('hidden'));
+ const points=route.map(key=>mapPoint(...mapPlaces[key]));
+ const xs=points.map(([x])=>x),ys=points.map(([,y])=>y);
+ const left=points.length?Math.min(...xs):0,right=points.length?Math.max(...xs):1000;
+ const top=points.length?Math.min(...ys):0,bottom=points.length?Math.max(...ys):mapLayer.height;
+ const padX=Math.min(72,width*.19),padY=Math.min(64,height*.2);
+ const unit=clamp(Math.max((right-left)/Math.max(1,width-2*padX),(bottom-top)/Math.max(1,height-2*padY),1.6*minUnit()),minUnit(),maxUnit());
+ setCamera((left+right-width*unit)/2,(top+bottom-height*unit)/2,unit,true);
 }
 function centerOnPin(key){
- const map=$('#map'),pin=map.querySelector('[data-pin="'+key+'"]');
- if(!pin||pin.hidden||camera.scale===1)return;
- const frame=map.getBoundingClientRect(),bounds=pin.getBoundingClientRect();
- if(bounds.left>=frame.left&&bounds.right<=frame.right&&bounds.top>=frame.top&&bounds.bottom<=frame.bottom)return;
- setCamera(camera.scale,camera.x+(frame.left+frame.right-bounds.left-bounds.right)/2,camera.y+(frame.top+frame.bottom-bounds.top-bounds.bottom)/2);
+ const pin=$('#map').querySelector(`[data-pin="${key}"]`);
+ if(!pin||pin.hasAttribute('hidden'))return;
+ const x=Number(pin.dataset.x),y=Number(pin.dataset.y);
+ const px=(x-camera.x)/camera.unit,py=(y-camera.y)/camera.unit;
+ if(px>=16&&px<=camera.width-16&&py>=16&&py<=camera.height-16)return;
+ setCamera(x-camera.width*camera.unit/2,y-camera.height*camera.unit/2,camera.unit);
 }
-function zoomAt(mult,px,py){
- const next=clamp(camera.scale*mult,1,maxScale),f=next/camera.scale;
- setCamera(next,px-(px-camera.x)*f,py-(py-camera.y)*f);
+function zoomAt(factor,px,py){
+ const unit=clamp(camera.unit/factor,minUnit(),maxUnit());
+ setCamera(camera.x+px*(camera.unit-unit),camera.y+py*(camera.unit-unit),unit);
 }
 function bindCamera(){
- const map=$('#map'),pan=$('#map-pan'),pointers=new Map();let start=null,dragged=false;
+ const map=$('#map'),pan=$('#map-pan'),pointers=new Map();
+ let start=null,dragged=false;
  pan.addEventListener('click',()=>{
    const active=map.classList.toggle('touch-pan');
    pan.setAttribute('aria-pressed',String(active));
    pan.textContent=active?'完成拖动':'拖动地图';
    $('#map-help .touch-hint').textContent=active?'单指拖动，双指缩放':'双指缩放，单指滑动页面';
  });
- const point=e=>{const box=map.getBoundingClientRect();return [e.clientX-box.left,e.clientY-box.top];};
- const measure=()=>{const [a,b]=pointers.values();return !b?{cx:a[0],cy:a[1],span:1}:{cx:(a[0]+b[0])/2,cy:(a[1]+b[1])/2,span:Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1]))};};
- const snapshot=()=>{start=pointers.size?{...measure(),scale:camera.scale,x:camera.x,y:camera.y}:null;};
+ const point=e=>{const bounds=map.getBoundingClientRect();return [e.clientX-bounds.left,e.clientY-bounds.top];};
+ const measure=()=>{
+   const [a,b]=pointers.values();
+   return b?{px:(a[0]+b[0])/2,py:(a[1]+b[1])/2,span:Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1]))}
+           :{px:a[0],py:a[1],span:1};
+ };
+ const snapshot=()=>{start=pointers.size?{...measure(),x:camera.x,y:camera.y,unit:camera.unit}:null;};
+ const pinTarget=e=>e.target.closest('[data-pin]');
  map.addEventListener('pointerdown',e=>{
-   if(e.button!==0||(pointers.size>=2&&!pointers.has(e.pointerId)))return;
+   if(e.button!==0||pointers.size>=2)return;
    if(!pointers.size)dragged=false;
    pointers.set(e.pointerId,point(e));snapshot();
-   if(e.pointerType!=='touch'&&!e.target.closest('button'))map.setPointerCapture(e.pointerId);
+   if(e.pointerType!=='touch'&&!pinTarget(e))map.setPointerCapture(e.pointerId);
  });
  map.addEventListener('pointermove',e=>{
    if(!pointers.has(e.pointerId)||!start)return;
    pointers.set(e.pointerId,point(e));
-   const {cx,cy,span}=measure();
-   const singleTouch=e.pointerType==='touch'&&pointers.size===1&&!map.classList.contains('touch-pan');
-   // Leave vertical one-finger swipes to the browser, even when zoomed in.
-   if(singleTouch&&(start.scale<=1||Math.abs(cy-start.cy)>=Math.abs(cx-start.cx)))return;
-   if(!dragged&&pointers.size===1&&Math.hypot(cx-start.cx,cy-start.cy)<5)return;
-   if(!dragged||pointers.size===2){for(const pid of pointers.keys())if(!map.hasPointerCapture(pid))map.setPointerCapture(pid);}
-   dragged=true;map.classList.add('dragging');
-   const z=clamp(start.scale*span/start.span,1,maxScale),f=z/start.scale;
-   setCamera(z,cx-(start.cx-start.x)*f,singleTouch?start.y:cy-(start.cy-start.y)*f);
+   const {px,py,span}=measure(),dx=px-start.px,dy=py-start.py;
+   const pageScroll=e.pointerType==='touch'&&pointers.size===1&&!map.classList.contains('touch-pan');
+   if(pageScroll&&Math.abs(dy)>=Math.abs(dx))return;
+   if(!dragged&&pointers.size===1&&Math.hypot(dx,dy)<5)return;
+   for(const id of pointers.keys())if(!map.hasPointerCapture(id))map.setPointerCapture(id);
+   dragged=true;
+   map.classList.add('dragging');
+   const unit=clamp(start.unit*start.span/span,minUnit(),maxUnit());
+   setCamera(start.x+start.px*start.unit-px*unit,pageScroll?start.y:start.y+start.py*start.unit-py*unit,unit);
  });
  const end=e=>{
    if(!pointers.delete(e.pointerId))return;
@@ -349,31 +436,38 @@ function bindCamera(){
    if(!pointers.size)map.classList.remove('dragging');
    snapshot();
  };
- window.addEventListener('pointerup',end);window.addEventListener('pointercancel',end);
+ window.addEventListener('pointerup',end);
+ window.addEventListener('pointercancel',end);
  map.addEventListener('wheel',e=>{
-   if(!e.deltaY||(e.deltaY>0&&camera.scale===1&&!e.ctrlKey&&!e.metaKey))return;
+   if(!e.deltaY||(e.deltaY>0&&camera.unit>=maxUnit()&&!e.ctrlKey&&!e.metaKey))return;
    e.preventDefault();
    const unit=e.deltaMode===1?16:e.deltaMode===2?map.clientHeight:1;
    zoomAt(Math.exp(-clamp(e.deltaY*unit,-360,360)*.002),...point(e));
  },{passive:false});
- map.addEventListener('dblclick',e=>{
-   if(!e.target.closest('button'))zoomAt(1.7,...point(e));
- });
+ map.addEventListener('dblclick',e=>{if(!pinTarget(e))zoomAt(1.7,...point(e));});
  $('.zoom').addEventListener('click',e=>{
-   const action=e.target.closest('button')?.dataset.zoom;if(!action)return;
+   const action=e.target.closest('button')?.dataset.zoom;
    if(action==='reset')fitRoute();
-   else zoomAt(action==='in'?1.33:1/1.33,map.clientWidth/2,map.clientHeight/2);
+   if(action==='in'||action==='out')zoomAt(action==='in'?1.4:1/1.4,camera.width/2,camera.height/2);
  });
  map.addEventListener('keydown',e=>{
-   if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();zoomAt(e.key==='-'?1/1.33:1.33,map.clientWidth/2,map.clientHeight/2);}
+   const pin=pinTarget(e);
+   if(pin&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showStop(pin.dataset.pin);revealDetail(false);return;}
+   if(['+','=','-'].includes(e.key)){e.preventDefault();zoomAt(e.key==='-'?1/1.4:1.4,camera.width/2,camera.height/2);}
    else if(e.key==='0'){e.preventDefault();fitRoute();}
-   else if(e.key.startsWith('Arrow')&&camera.scale>1){e.preventDefault();setCamera(camera.scale,camera.x+(e.key==='ArrowLeft'?36:e.key==='ArrowRight'?-36:0),camera.y+(e.key==='ArrowUp'?36:e.key==='ArrowDown'?-36:0));}
+   else if(e.key.startsWith('Arrow')){
+     e.preventDefault();
+     const step=36*camera.unit;
+     setCamera(camera.x+(e.key==='ArrowLeft'?-step:e.key==='ArrowRight'?step:0),camera.y+(e.key==='ArrowUp'?-step:e.key==='ArrowDown'?step:0),camera.unit);
+   }
  });
  new ResizeObserver(()=>{
+   if(!mapLayer)return;
    if(camera.fitted||!camera.width||!camera.height)fitRoute();
-   else setCamera(camera.scale,camera.x*map.clientWidth/camera.width,camera.y*map.clientHeight/camera.height);
+   else setCamera(camera.x+(camera.width-map.clientWidth)*camera.unit/2,camera.y+(camera.height-map.clientHeight)*camera.unit/2,camera.unit);
  }).observe(map);
 }
+
 init();
 </script>
 </body>
