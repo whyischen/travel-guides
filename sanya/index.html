@@ -11,7 +11,7 @@
 .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 13px}.tab{--c:var(--teal);display:block;position:relative;background:var(--chip);border:1px solid transparent;border-radius:12px;padding:8px 8px 7px 23px;text-align:left;cursor:pointer;line-height:1.35;min-height:52px}.tab::before{content:"";position:absolute;top:14px;left:10px;width:7px;height:7px;background:var(--c);border-radius:50%}.tab:hover{background:#f8faf9}.tab[aria-pressed=true]{background:#fff;border-color:var(--ink);box-shadow:inset 0 0 0 .5px var(--ink)}.tab-date{display:block;font-size:13px;font-weight:750;font-variant-numeric:tabular-nums}.tab-name{display:block;color:var(--muted);font-size:12px;margin-top:2px;white-space:nowrap}
 .map-toolbar{display:flex;align-items:center;gap:7px 14px;justify-content:space-between;flex-wrap:wrap;margin:0 0 9px}.seg,.layers{display:flex;align-items:center;gap:4px}.seg{background:var(--chip);padding:3px;border-radius:999px}.seg button,.layers button{border:0;border-radius:999px;cursor:pointer;font-size:13px;white-space:nowrap;min-height:40px}.seg button{background:none;padding:0 13px;font-weight:650;color:var(--muted)}.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:var(--shadow)}.layers button{background:var(--chip);padding:0 9px;display:inline-flex;align-items:center;gap:4px}.layers button[aria-pressed=false]{background:white;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted);text-decoration:line-through}.layers button:disabled{opacity:.45;cursor:default}.layer-dot{width:7px;height:7px;background:#8b5d39;border-radius:50%}.layer-dot.sight{background:var(--teal)}.layer-dot.stay{border-radius:2px;background:#4c5e73}
 /* Clip the map artwork without creating scroll containers that trap touch panning. */
-.map-shell{min-width:0}.map-frame{position:relative;isolation:isolate;overflow:clip;height:clamp(360px,58vh,550px);border-radius:17px;border:1px solid #d2e0d9;background:var(--sea)}.map{position:absolute;inset:0;overflow:clip;touch-action:pan-y;user-select:none;cursor:grab}.map.dragging{cursor:grabbing}.map:focus-visible{outline-offset:-3px}.map-world,.base{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0}.base{pointer-events:none}.geo-label{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));color:#56776b;font-size:12px;letter-spacing:.095em;font-weight:750;pointer-events:none;white-space:nowrap}.map-caption{position:absolute;left:10px;top:9px;background:#fffffff2;color:var(--muted);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:650;z-index:3;pointer-events:none;max-width:calc(100% - 72px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.zoom{position:absolute;right:9px;top:9px;display:flex;flex-direction:column;gap:6px;z-index:3}.zoom button{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid #d4e1da;background:#fff;box-shadow:var(--shadow);border-radius:50%;cursor:pointer;font-size:20px;line-height:1}.zoom button:last-child{font-size:11px;font-weight:700}.zoom button:disabled{opacity:.55;cursor:default}.map-foot{display:flex;gap:5px 12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:7px 2px 8px;color:var(--muted);font-size:11px}.key{display:flex;flex-wrap:wrap;gap:5px 11px}.key b{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.key i{width:12px;height:3px;border-radius:2px;background:var(--c)}
+.map-shell{min-width:0}.map-frame{position:relative;isolation:isolate;overflow:clip;height:clamp(360px,58vh,550px);border-radius:17px;border:1px solid #d2e0d9;background:var(--sea)}.map{position:absolute;inset:0;overflow:clip;touch-action:pan-y;user-select:none;cursor:grab}.map.touch-pan{touch-action:none}.map.dragging{cursor:grabbing}.map:focus-visible{outline-offset:-3px}.map-world,.base{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0}.base{pointer-events:none}.geo-label{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));color:#56776b;font-size:12px;letter-spacing:.095em;font-weight:750;pointer-events:none;white-space:nowrap}.map-caption{position:absolute;left:10px;top:9px;background:#fffffff2;color:var(--muted);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:650;z-index:3;pointer-events:none;max-width:calc(100% - 72px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.zoom{position:absolute;right:9px;top:9px;display:flex;flex-direction:column;gap:6px;z-index:3}.zoom button{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid #d4e1da;background:#fff;box-shadow:var(--shadow);border-radius:50%;cursor:pointer;font-size:20px;line-height:1}.zoom button:last-child{font-size:11px;font-weight:700}.zoom button:disabled{opacity:.55;cursor:default}.map-tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px 9px}.map-pan{display:none;border:1px solid #d4e1da;border-radius:999px;background:#fff;color:var(--ink);padding:6px 11px;min-height:38px;cursor:pointer}.map-pan[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}.touch-hint{display:none}@media(any-pointer:coarse){.map-pan{display:inline-block}.desktop-hint{display:none}.touch-hint{display:inline}}.map-foot{display:flex;gap:5px 12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:7px 2px 8px;color:var(--muted);font-size:11px}.key{display:flex;flex-wrap:wrap;gap:5px 11px}.key b{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.key i{width:12px;height:3px;border-radius:2px;background:var(--c)}
 .pin{--c:var(--teal);position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%) scale(var(--pin-scale,1));width:44px;height:44px;border:0;background:transparent;display:grid;place-items:center;padding:0;cursor:pointer;border-radius:50%;z-index:1}.pin[aria-pressed=true],.pin:focus-visible{z-index:2}.pin.context:not([aria-pressed=true]){opacity:.65}.pin .dot{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px #143b355a;background:var(--c);color:#fff;font-size:11px;font-weight:800;line-height:1;pointer-events:none}.pin:hover .dot,.pin[aria-pressed=true] .dot{box-shadow:0 0 0 2px var(--c),0 2px 7px #143b3560}.pin-label{position:absolute;top:100%;left:50%;transform:translate(-50%,-9px);white-space:nowrap;font-weight:750;font-size:11px;color:#263a32;background:#fffffff0;padding:0 5px;border:1px solid #d8e4dc;border-radius:5px;pointer-events:none}.pin[data-side=up] .pin-label{top:auto;bottom:100%;transform:translate(-50%,9px)}.pin[data-side=right] .pin-label{left:calc(100% - 3px);top:50%;transform:translate(0,-50%)}.pin[data-side=left] .pin-label{left:3px;top:50%;transform:translate(-100%,-50%)}
 .detail{border-radius:15px;background:var(--panel);padding:13px 16px 14px;min-width:0;scroll-margin-block:10px}.detail-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.035em;color:var(--teal)}.tag{border-radius:999px;font-size:11px;font-weight:700;padding:1px 8px;background:#e4ede7;color:#255c4c;white-space:nowrap}.detail h3{font-size:18px;line-height:1.35;margin:4px 0 3px}.detail .meta{color:var(--muted);font-size:13px}.detail .description{font-size:14px;margin-top:4px}.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:43px;padding:5px 10px;border:1px solid #d1dfd6;border-radius:999px;text-decoration:none;font-size:12px;font-weight:720;background:#fff;color:#185243}.btn.primary{background:#186350;color:white;border-color:#186350}.btn:hover{background:#e8f2ec}.btn.primary:hover{background:#114b3d}.hint{color:var(--muted);font-size:11px;margin-top:6px}
 .schedule-head{display:flex;justify-content:space-between;align-items:baseline;gap:3px 10px;flex-wrap:wrap;margin:19px 0 7px}.schedule-head h2{font-size:20px}.schedule-head p{color:var(--muted);font-size:12px}.schedule{display:grid;gap:10px}.day-card{--c:var(--teal);border:1px solid var(--line);border-radius:15px;padding:13px 15px;min-width:0}.day-head{border-bottom:1px solid var(--line);padding-bottom:7px;margin-bottom:3px}.day-head .eyebrow{color:var(--c)}.day-head h3{font-size:17px;line-height:1.4}.day-head p{color:var(--muted);font-size:12px;margin-top:2px}.rows{list-style:none;margin:0;padding:0}.rows li{display:grid;grid-template-columns:4.7em minmax(0,1fr) 41px;gap:7px;align-items:start;padding:6px 0}.rows li+li{border-top:1px solid #edf0ed}.time{font-size:12px;font-weight:730;font-variant-numeric:tabular-nums;color:var(--c);padding-top:3px;overflow-wrap:anywhere}.stop-name{background:none;border:0;cursor:pointer;text-align:left;padding:0;font-weight:750;line-height:1.45;text-decoration:underline;text-decoration-color:#9fbbb0;text-underline-offset:3px}.stop-name:hover,.stop-name[aria-current=location]{color:var(--teal)}.row-copy{color:var(--muted);font-size:13px;margin-top:3px}.row-go{width:41px;height:41px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-decoration:none;color:var(--teal);font-size:17px}.row-go:hover{background:var(--chip)}.day-note{background:var(--panel);margin-top:6px;padding:7px 9px;border-radius:8px;font-size:12px}.day-alt{margin-top:7px;padding-top:6px;border-top:1px dashed var(--line);color:var(--muted);font-size:12px;line-height:1.75}.day-alt .alt-tag{font-size:11px;font-weight:700;margin-right:7px;opacity:.75}.day-alt .stop-name{font-size:12px;font-weight:650;color:var(--muted);text-decoration-color:#c9d4cd}.day-note a,.notes a{font-weight:700;color:var(--teal);text-underline-offset:3px}
@@ -39,9 +39,9 @@
   <div class="map-frame">
    <div class="map" id="map" tabindex="0" role="region" aria-label="交互路线示意图" aria-describedby="map-help"></div>
    <h2 id="map-title" class="map-caption">三亚路线总览</h2>
-   <div class="zoom" role="group" aria-label="地图缩放"><button type="button" data-zoom="in" aria-label="放大地图">+</button><button type="button" data-zoom="out" aria-label="缩小地图">−</button><button type="button" data-zoom="reset" aria-label="重置地图视野">复位</button></div>
+   <div class="zoom" role="group" aria-label="地图缩放"><button type="button" data-zoom="in" aria-label="放大地图">+</button><button type="button" data-zoom="out" aria-label="缩小地图">−</button><button type="button" data-zoom="reset" aria-label="查看整段路线">全览</button></div>
   </div>
-  <div class="map-foot"><div class="key" id="key"></div><span id="map-help">示意图不按比例 · 点站点看详情 · 单指上下滑页面，双指或用按钮缩放</span></div>
+  <div class="map-foot"><div class="key" id="key"></div><div class="map-tools"><span id="map-help">路线示意图 · <span class="desktop-hint">拖动平移，滚轮或双击缩放</span><span class="touch-hint">双指缩放，单指滑动页面</span></span><button type="button" class="map-pan" id="map-pan" aria-controls="map" aria-pressed="false">拖动地图</button></div></div>
  </div>
  <section id="detail" class="detail" aria-labelledby="detail-title" aria-live="polite" tabindex="-1"></section>
 </section>
@@ -194,7 +194,7 @@ function init(){
      if(activeDay==='all')activeDay=rowDay;
      updateView();
    }else applyFilters();
-   showStop(key);revealDetail(true);
+   showStop(key);centerOnPin(key);revealDetail(true);
  });
  bindCamera();showDay('all');
 }
@@ -250,7 +250,7 @@ function renderMap(){
  }).join('')+'</div>';
  $('#key').innerHTML=legendDays.map(d=>`<b style="--c:${days[d].color}"><i></i>${days[d].date}</b>`).join('')+(id==='all'?'<span>返程点「12/21」查看</span>':walk?'<span>酒店周边 · 虚线为步行顺序</span>':'');
  document.querySelectorAll('[data-layer]').forEach(b=>{b.disabled=!Object.keys(pins).some(key=>kinds[key]===b.dataset.layer);b.title=b.disabled?'当前地图没有这类地点':'';});
- applyFilters();setCamera(1,0,0);
+ applyFilters();fitRoute();
 }
 function applyFilters(){
  document.querySelectorAll('#map [data-pin]').forEach(b=>{const k=kinds[b.dataset.pin];b.hidden=!!k&&!visible[k];});
@@ -271,11 +271,14 @@ function showStop(key){
  const link=(url,text,kind,extra='')=>`<a class="btn ${extra}" data-amap="${kind}" href="${esc(url)}" target="_blank" rel="noopener">${text} ↗</a>`;
  $('#detail').innerHTML=`<div class="detail-top"><span class="eyebrow">地点详情</span><span class="tag">${p.tag||(key==='hotel'?'三晚住宿':p.dest?'岛上步行':key==='li'?'停航备选':'高德地图')}</span></div><h3 id="detail-title">${esc(p.name)}</h3><p class="meta">${esc(p.meta)}</p><p class="description">${esc(p.detail)}</p>${foodPhoto(key)}<div class="quick">${link(place(p,true),'高德看地点','place')}${link(travel(target,true,walkStops.has(key)),goLabel,'go','primary')}${link(place(p,false),'网页地图','web','web')}</div><p class="hint">${target.loc?'手机可尝试打开高德 App；没唤起就用网页地图。':'打开高德后选择匹配结果，再点「到这去」。'}</p>`;
 }
-const camera={scale:1,x:0,y:0,suppressUntil:0};
+const camera={scale:1,x:0,y:0,width:0,height:0,fitted:true,suppressUntil:0};
 const maxScale=4;
 const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
-function setCamera(scale,x,y){
+function setCamera(scale,x,y,fitted=false){
  const map=$('#map'),world=$('#map-world');if(!world)return;
+ camera.fitted=fitted;
+ camera.width=map.clientWidth;
+ camera.height=map.clientHeight;
  camera.scale=clamp(scale,1,maxScale);
  camera.x=clamp(x,map.clientWidth*(1-camera.scale),0);
  camera.y=clamp(y,map.clientHeight*(1-camera.scale),0);
@@ -285,12 +288,39 @@ function setCamera(scale,x,y){
  $('[data-zoom=in]').disabled=camera.scale>=maxScale;
  $('[data-zoom=out]').disabled=camera.scale<=1;
 }
+function fitRoute(){
+ const map=$('#map'),layout=layouts[mapMode==='walk'?'walk':activeDay];
+ const keys=Object.entries(layout.lines)
+   .filter(([day])=>mapMode!=='walk'||activeDay==='all'||day===activeDay)
+   .flatMap(([,route])=>route);
+ const points=[...new Set(keys)].filter(key=>!map.querySelector('[data-pin="'+key+'"]')?.hidden).map(key=>layout.pins[key]);
+ const width=map.clientWidth,height=map.clientHeight;
+ if(!points.length||!width||!height){setCamera(1,0,0,true);return;}
+ const xs=points.map(([x])=>x/100*width),ys=points.map(([,y])=>y/100*height);
+ const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
+ const padX=Math.min(80,width*.23),padY=Math.min(68,height*.22);
+ const scale=clamp(Math.min((width-2*padX)/Math.max(right-left,1),(height-2*padY)/Math.max(bottom-top,1)),1,2);
+ setCamera(scale,(width-(left+right)*scale)/2,(height-(top+bottom)*scale)/2,true);
+}
+function centerOnPin(key){
+ const map=$('#map'),pin=map.querySelector('[data-pin="'+key+'"]');
+ if(!pin||pin.hidden||camera.scale===1)return;
+ const frame=map.getBoundingClientRect(),bounds=pin.getBoundingClientRect();
+ if(bounds.left>=frame.left&&bounds.right<=frame.right&&bounds.top>=frame.top&&bounds.bottom<=frame.bottom)return;
+ setCamera(camera.scale,camera.x+(frame.left+frame.right-bounds.left-bounds.right)/2,camera.y+(frame.top+frame.bottom-bounds.top-bounds.bottom)/2);
+}
 function zoomAt(mult,px,py){
  const next=clamp(camera.scale*mult,1,maxScale),f=next/camera.scale;
  setCamera(next,px-(px-camera.x)*f,py-(py-camera.y)*f);
 }
 function bindCamera(){
- const map=$('#map'),pointers=new Map();let start=null,dragged=false;
+ const map=$('#map'),pan=$('#map-pan'),pointers=new Map();let start=null,dragged=false;
+ pan.addEventListener('click',()=>{
+   const active=map.classList.toggle('touch-pan');
+   pan.setAttribute('aria-pressed',String(active));
+   pan.textContent=active?'完成拖动':'拖动地图';
+   $('#map-help .touch-hint').textContent=active?'单指拖动，双指缩放':'双指缩放，单指滑动页面';
+ });
  const point=e=>{const box=map.getBoundingClientRect();return [e.clientX-box.left,e.clientY-box.top];};
  const measure=()=>{const [a,b]=pointers.values();return !b?{cx:a[0],cy:a[1],span:1}:{cx:(a[0]+b[0])/2,cy:(a[1]+b[1])/2,span:Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1]))};};
  const snapshot=()=>{start=pointers.size?{...measure(),scale:camera.scale,x:camera.x,y:camera.y}:null;};
@@ -304,7 +334,7 @@ function bindCamera(){
    if(!pointers.has(e.pointerId)||!start)return;
    pointers.set(e.pointerId,point(e));
    const {cx,cy,span}=measure();
-   const singleTouch=e.pointerType==='touch'&&pointers.size===1;
+   const singleTouch=e.pointerType==='touch'&&pointers.size===1&&!map.classList.contains('touch-pan');
    // Leave vertical one-finger swipes to the browser, even when zoomed in.
    if(singleTouch&&(start.scale<=1||Math.abs(cy-start.cy)>=Math.abs(cx-start.cx)))return;
    if(!dragged&&pointers.size===1&&Math.hypot(cx-start.cx,cy-start.cy)<5)return;
@@ -320,18 +350,29 @@ function bindCamera(){
    snapshot();
  };
  window.addEventListener('pointerup',end);window.addEventListener('pointercancel',end);
- map.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();zoomAt(Math.exp(-e.deltaY*0.008),...point(e));},{passive:false});
+ map.addEventListener('wheel',e=>{
+   if(!e.deltaY||(e.deltaY>0&&camera.scale===1&&!e.ctrlKey&&!e.metaKey))return;
+   e.preventDefault();
+   const unit=e.deltaMode===1?16:e.deltaMode===2?map.clientHeight:1;
+   zoomAt(Math.exp(-clamp(e.deltaY*unit,-360,360)*.002),...point(e));
+ },{passive:false});
+ map.addEventListener('dblclick',e=>{
+   if(!e.target.closest('button'))zoomAt(1.7,...point(e));
+ });
  $('.zoom').addEventListener('click',e=>{
    const action=e.target.closest('button')?.dataset.zoom;if(!action)return;
-   if(action==='reset')setCamera(1,0,0);
+   if(action==='reset')fitRoute();
    else zoomAt(action==='in'?1.33:1/1.33,map.clientWidth/2,map.clientHeight/2);
  });
  map.addEventListener('keydown',e=>{
    if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();zoomAt(e.key==='-'?1/1.33:1.33,map.clientWidth/2,map.clientHeight/2);}
-   else if(e.key==='0'){e.preventDefault();setCamera(1,0,0);}
+   else if(e.key==='0'){e.preventDefault();fitRoute();}
    else if(e.key.startsWith('Arrow')&&camera.scale>1){e.preventDefault();setCamera(camera.scale,camera.x+(e.key==='ArrowLeft'?36:e.key==='ArrowRight'?-36:0),camera.y+(e.key==='ArrowUp'?36:e.key==='ArrowDown'?-36:0));}
  });
- window.addEventListener('resize',()=>setCamera(camera.scale,camera.x,camera.y));
+ new ResizeObserver(()=>{
+   if(camera.fitted||!camera.width||!camera.height)fitRoute();
+   else setCamera(camera.scale,camera.x*map.clientWidth/camera.width,camera.y*map.clientHeight/camera.height);
+ }).observe(map);
 }
 init();
 </script>
